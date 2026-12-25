@@ -1,6 +1,6 @@
 {
   "manifest_version": 2,
-  "generated_at": "2026-12-26T01:30:00+07:00",
+  "generated_at": "2026-12-26T02:10:00+07:00",
   "min_client_version": "1.0.1",
   "base_url": "https://raw.githubusercontent.com/vdthanh224-dev/daivietchien-resources/resources-v2/",
   "heavy_file_threshold_bytes": 150000,
@@ -538,811 +538,811 @@
       "description_vi": "Một gói chung chứa các file skin nặng: khung hình skin động và file skin dung lượng lớn. Tải một lần cho mọi skin nặng.",
       "version": 2,
       "file": "skin-nang-v2.zip",
-      "size_bytes": 14563025,
-      "installed_size_bytes": 14474365,
-      "sha256": "62afa603d413caf936c81df0bdb4c8aa310eb73742aec41561f7198f5a563026",
+      "size_bytes": 13371319,
+      "installed_size_bytes": 13283250,
+      "sha256": "cf52409cfc7b38f8444719f75a374338fccd7af7e14ef2026ebd38f915a1f2e9",
       "min_client_version": "1.0.1",
       "required": false,
       "files": [
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_00.webp",
-          "size_bytes": 39838,
-          "sha256": "8d6df93b37e87be52b55889c0565f5e9af9d92284f0b5df4186b758b6d6d3dff"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_01.webp",
-          "size_bytes": 39284,
-          "sha256": "994a13d67fc58db25ab12b67c52cdeec13911896e0282534fd5676fd625d950b"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_02.webp",
-          "size_bytes": 38950,
-          "sha256": "3186485f0f2062184a906f5fff7af71735dba54296b95e5535d5c4b2e76093c9"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_03.webp",
-          "size_bytes": 38468,
-          "sha256": "784ae19596df50ad01a4624185a6a8834eb6e3b1775db720253354b657e1ec62"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_04.webp",
-          "size_bytes": 38374,
-          "sha256": "66f977fa694ca7ceb4440d1861d9b890594c130e3a5871778ebd837db42375b0"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_05.webp",
-          "size_bytes": 38254,
-          "sha256": "c6eb54517d70a800b915e2f129803beaa0a6fa578d42de71dad3f2df70ebd532"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_06.webp",
-          "size_bytes": 38036,
-          "sha256": "de994f595cc955498837383e41d09af1437708a14a69d1b9bb6e6fa74fd9ef31"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_07.webp",
-          "size_bytes": 37986,
-          "sha256": "33af43268df28dbe700683a72b70780267788bc304c6c623611b358d3b426a3b"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_08.webp",
-          "size_bytes": 37628,
-          "sha256": "c55484efd9b189b0725e312b8455c087fabfa20f0d1e7bd68e4e22ca347909ae"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_09.webp",
-          "size_bytes": 37486,
-          "sha256": "9dae39eb03a3832add948650ac163618abe390193a6ba404aaf60b2b59951be1"
+          "size_bytes": 32508,
+          "sha256": "dc983036b81d47f0497100c15597aa6dc2c89452f6f5c5c53f3922a9add86c8d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_10.webp",
-          "size_bytes": 37630,
-          "sha256": "ea860796d38e3157ab2d24ce27b34ef8da530b0e0c1f7f17e113c505a595a495"
+          "size_bytes": 30550,
+          "sha256": "97ce4ce5307d00e0646f5f4d137c5db6803539d6576b60415c85a26a19268a3a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_100.webp",
-          "size_bytes": 34266,
-          "sha256": "34b0956db213e907c673220b6ee8cb26d4db7363f28823fd360f9764b151628c"
+          "size_bytes": 24834,
+          "sha256": "5160f4bd363ea610461c7e0c5686b152229c7d5f18d0248f1c4df80b37e6f2f4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_101.webp",
-          "size_bytes": 34172,
-          "sha256": "0f06f5231e567646cd79864accee785193ba208fe033018262d166876fa7745a"
+          "size_bytes": 26182,
+          "sha256": "be7dd064f44a1938c47455b4a33ddc94fa47078caf99e03adabeb2d74f996f06"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_102.webp",
-          "size_bytes": 34144,
-          "sha256": "36de74698b895637bdffe960c8f7babfa697e3bfd850c37d08a907aa94326404"
+          "size_bytes": 30108,
+          "sha256": "e8290ca892f928e2ae1722a6410e83b8e1c806aee39cd1dcb5f903b00abb03ef"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_103.webp",
-          "size_bytes": 33840,
-          "sha256": "978637069b841567390012d9c8f63b6baad9f6c262a39bda0413f33057307cc6"
+          "size_bytes": 28786,
+          "sha256": "938006f80a39a8c81e07523b2aa790b6010321218c9c3b189e34f0e8e35c9b1d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_104.webp",
-          "size_bytes": 33774,
-          "sha256": "0dde16b6f81a5148f209014634ebee3b69a1073152406f67f467dcdb27ede009"
+          "size_bytes": 27228,
+          "sha256": "b6113cc54c3420b32bd06f82dbfa24889a2e7e575347f52036741d4ef1a1bd90"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_105.webp",
-          "size_bytes": 33548,
-          "sha256": "9ea570f9fe8dcbd88cfefd37d023dfdd8308246dd9a358769eb29d4298da70bb"
+          "size_bytes": 26336,
+          "sha256": "eb9e45806f465f41c45ebebf3a0c6fea01f1273c869f57114047e1f702cc9e1b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_106.webp",
-          "size_bytes": 33408,
-          "sha256": "3a3dbc8cee0f82177f6183d8cd04435149ab20e2e27f377bf1aca488caea65f6"
+          "size_bytes": 25664,
+          "sha256": "a39ad28684798415df185b94647e147b0db80bb59015620a7b00211aeef3c084"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_107.webp",
-          "size_bytes": 33198,
-          "sha256": "6f1bf735fff5017ff60f897fae6bb4776482888ccfd4d40f4ca2cdc196ec6203"
+          "size_bytes": 25062,
+          "sha256": "4ee1411618ae021a989006ace025250f5481ff69c5b91f78d9661f2fbd9ad45b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_108.webp",
-          "size_bytes": 33220,
-          "sha256": "b66f262303288edeb232815fc07b2d13f1df0acfad2c6fddcb40b3ed2ca78e26"
+          "size_bytes": 25094,
+          "sha256": "4e468edb0ceba36f5757c123aa478983fdd1c9e1e76d29d0399f98fcf3cb38af"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_109.webp",
-          "size_bytes": 33102,
-          "sha256": "2d558735a64f68b4b4880544f3524cd10f49375b5dbde543ad126dd8861e6722"
+          "size_bytes": 25220,
+          "sha256": "80cc67b44c88ec4f51c523bb6d4e8b2f2bc160cabebeb8096c55c4a57fb7406e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_11.webp",
-          "size_bytes": 37378,
-          "sha256": "18566d054d7c56fc71078e430b86a3d0d1767eec13e7e8b0e398f0e6944d2cb9"
+          "size_bytes": 29276,
+          "sha256": "284d2cf51e4becfc74c4a45d164ab3651338d5cda91c3639d9af4b8e5f29db57"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_110.webp",
-          "size_bytes": 33176,
-          "sha256": "1d109c92bc64413f2885fcbd5dd7449883b71551148c91c64f659bc07c0ca721"
+          "size_bytes": 25834,
+          "sha256": "fc0fce32d592a498f1039e997b99be2318d53c69898a818e1a180759d412ec95"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_111.webp",
-          "size_bytes": 33432,
-          "sha256": "c66b10eb537356a605695195094095e601d4cbfcef009fe37364df0daf17e9ad"
+          "size_bytes": 26740,
+          "sha256": "e6d50a2816216e41258265feda561235c3f4bfadbac53917b6bdf34dc74942c4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_112.webp",
-          "size_bytes": 33250,
-          "sha256": "eb75ec6f61fe0542b03bef39f5ffe48617bef355adeb5b448b38af7582eafd97"
+          "size_bytes": 27622,
+          "sha256": "89a473dee133de6052054026caf3fbc198603da8103c4c263f99737aee767772"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_113.webp",
-          "size_bytes": 33524,
-          "sha256": "a0a7451d535c862bd61aee8d1e5765dd46a2b018f5a47291e46ccddcd156b2c5"
+          "size_bytes": 29970,
+          "sha256": "9fe068dccd292d28ff074fdedf6a70d729f332b837ce2950946e40627c20b0b0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_114.webp",
-          "size_bytes": 33488,
-          "sha256": "565985753743ca4d306adfbc1108289889310e22b5ce2a46fb079cb65fc2a9fd"
+          "size_bytes": 29906,
+          "sha256": "6fc1356680e342ab1b84544913803a09c22ec544bc4b780d6482af778b244da4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_115.webp",
-          "size_bytes": 33628,
-          "sha256": "f0c7c9fcd9c18678a8e062524b653adc5a1be928dd73e4e9b8d20a4fecc4a2f4"
+          "size_bytes": 26802,
+          "sha256": "8a358599ab1a436644810427f61541d00ea36a6cc181c8460b6d1e596120386d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_116.webp",
-          "size_bytes": 34044,
-          "sha256": "18a24d58cc98f29fa9bffec8e457d8fdc71d89c4a8126a172cc19c78ad703199"
+          "size_bytes": 25788,
+          "sha256": "6635f71d589e2403f6de75ee5b2b3daea7cd106c21644def2264ed336f0cfeaa"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_117.webp",
-          "size_bytes": 34322,
-          "sha256": "8e3e7ae62ee0ff5fff03e5a66ae591ea48680326611308a472e18f810209ed61"
+          "size_bytes": 25126,
+          "sha256": "bb8ea867f61137c7368b02bfb718eb74b3f6a95f73b2bfa997da39cb79b97528"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_118.webp",
-          "size_bytes": 34470,
-          "sha256": "e7452cd72fb5d864f7bddb4a5a325c421d722e0ab492fb0b344af5e0a04ab063"
+          "size_bytes": 25240,
+          "sha256": "d1ef595539f07937afb1d9e6d479549018214f6da3dbac57b6a1a23006cfb5b7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_119.webp",
-          "size_bytes": 34880,
-          "sha256": "1cd12ff3d1a6d831cbf5fed1c3cfc6e18be5cd54e560e64c08e182042bd0cc53"
+          "size_bytes": 25292,
+          "sha256": "7efa5794e448296c9cdc577044ac74fae624f240f84f78445dfca37c7129f7de"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_12.webp",
-          "size_bytes": 37288,
-          "sha256": "00feb1855c42dc45f59749bd26de374b29de201968cc59b176d8bd9d632ef655"
+          "size_bytes": 28818,
+          "sha256": "e38ec638c2d23465ab3f96224ca9126c45d8a42679ff93e96d5cec6dc950cb80"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_120.webp",
-          "size_bytes": 35388,
-          "sha256": "e88cc76528033e69d21cef93f568617b8cfcabbeb8dda1ce78b361db7ff93c77"
+          "size_bytes": 25620,
+          "sha256": "9473fd1517d35f4964d20b677aec12f76211806b1cde3160e84c8e8c7d7e9612"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_121.webp",
-          "size_bytes": 36054,
-          "sha256": "55d5cecb80cae2e73b4ef2d026d42d41cc74387e32ada086937160ed45474113"
+          "size_bytes": 25974,
+          "sha256": "ab081de53663f9fc34670f2196c93be8e63fe1d8b180ddab874381784296e810"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_122.webp",
-          "size_bytes": 36294,
-          "sha256": "9f48c64f4935301bcfb18cc673cab85a3931fa5d7d619ab24267c327123a26be"
+          "size_bytes": 26746,
+          "sha256": "f063b7873741a4d59642cc5e56fdb4cef2631d014f3e13c99d11effb1c8edaaf"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_123.webp",
-          "size_bytes": 36728,
-          "sha256": "3006d342263c062bb3f195dd0c01e26ef3b610d02cf88f72ff590d12c3aa7072"
+          "size_bytes": 28760,
+          "sha256": "338eef77bbff0db83250891fb9c96285e4ef5ce974b936cf87fc6aa5d839b553"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_124.webp",
-          "size_bytes": 37248,
-          "sha256": "d34fbbe87c3ff2efe3561089c2b64a7d60f024f1b7dbf776a46a023bb075abe2"
+          "size_bytes": 32336,
+          "sha256": "80922e1043979af9fa282da962d3efaeaae96a48c2cdfbff3d425423a9547938"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_125.webp",
-          "size_bytes": 38114,
-          "sha256": "d0b2006f7a6884db3532ffc7c0c7f4f243ab46dea38352bf9ea69de71ce67b86"
+          "size_bytes": 29616,
+          "sha256": "c61e5b7bfe78386eca5c6f8a03721c7fa99736d10e257ecf87b3af0298560d83"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_126.webp",
-          "size_bytes": 38944,
-          "sha256": "420dee5023972a0414bfadc949aa14f686425c330cc9705776920c658926ff9e"
+          "size_bytes": 28180,
+          "sha256": "6ecf8d3bd68f1308f515a6bfd3e151e4176ab496e39a1d7b377d4e05020cad07"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_127.webp",
-          "size_bytes": 39332,
-          "sha256": "c82800ecba32243003c0076c141afb4315db620f3f28d12f1e0d7378ec7918de"
+          "size_bytes": 27402,
+          "sha256": "c3e22cd27797a5048729f73a314a3206b1207625bb4c7db05d532cfad648aa18"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_128.webp",
-          "size_bytes": 39910,
-          "sha256": "caace2ab7e7bdb0f7108a8cb6feb7d5cf5f6e27bace6e5bce790ce4d204d56db"
+          "size_bytes": 26956,
+          "sha256": "c9ba60aa8ebf02af7fa56dc23f930d0685c50d72403dc4762cda20288813f34a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_129.webp",
-          "size_bytes": 41028,
-          "sha256": "9c40514cd49af8e35e4566ab0a8950d874044f73177395765a33632a377d3714"
+          "size_bytes": 26690,
+          "sha256": "2ddd1d5c7d6547e21750848b4e2ece7729bdd1c5fbf0d89014223bfe3d7badea"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_13.webp",
-          "size_bytes": 37226,
-          "sha256": "5ff23329c22d3e68eb26fafc264d7287a5ccfa9898b57b58d13252a48bcd13eb"
+          "size_bytes": 28238,
+          "sha256": "7142467bb81106cae3e405b4ca416ee0080a1596d7f7661e5b8b67c6123b1c4f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_130.webp",
-          "size_bytes": 42026,
-          "sha256": "fdfa16d777f806ebfd3bb1ad79776a0991cfb8c657af6efa9d52b24355248073"
+          "size_bytes": 26708,
+          "sha256": "85442d340ea477eb00e77f1f2f8b60371b0c627fcb1e30c40d9aba5d67ab68c3"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_131.webp",
-          "size_bytes": 42292,
-          "sha256": "bf7a82682f6c633fe1e1b650808ba20129e5baab280d177970ce2fb42146c5a4"
+          "size_bytes": 27422,
+          "sha256": "74b065929da0f16d7e5867e33baa936d25efe708bc21e92849baf4e5591c46fb"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_132.webp",
-          "size_bytes": 44038,
-          "sha256": "1f976534f356deab2032a9592db619df2b087ba6285be05aa89ec7142990f760"
+          "size_bytes": 27758,
+          "sha256": "2e1b8ea4212df1e0621331bca63264afb6a949dab703a3cb7c6f08eb082ce7bb"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_133.webp",
-          "size_bytes": 42144,
-          "sha256": "1ffd1dc5dd1ccf8130b5f7ed8a784786a3d8ff2381f3279c3aaf306c5b4097b8"
+          "size_bytes": 28668,
+          "sha256": "1814b1da71c4b904247c2e6c6ee333b7a97f70a0cc664aa044ed1f7744afd2ce"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_134.webp",
-          "size_bytes": 40948,
-          "sha256": "4009eb411fbbcf5590351dae9fe462d773d2ac224f0b435750fb5be64754adc3"
+          "size_bytes": 30280,
+          "sha256": "f69a5d90f8e6c54742f6c96a9744383348ca9e1f1e872dbb4a207397028dbaa7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_135.webp",
-          "size_bytes": 39774,
-          "sha256": "17d0fdec23da09a6c1e5273b2f0c2005a65751d6a7ea1b7635577ebd3e1e3d6d"
+          "size_bytes": 32202,
+          "sha256": "6ac1bfb169fa61b7e0e2836a9be7fd880918fcf90d1998fba5028deca9b5be07"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_136.webp",
-          "size_bytes": 39372,
-          "sha256": "19e422f6a28ff7f67aaf4f14970e6809667cd0fe448898e3b9ddc4b6a5b4d26c"
+          "size_bytes": 29116,
+          "sha256": "b30729319e4291cbcc3f719e2ba107f3269cae5adfc3e2f2f22ee1bba2ef0629"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_137.webp",
-          "size_bytes": 38546,
-          "sha256": "67d0396603c998f240d3b3c0559537d7fc9e1136ecec8298f92f5a5a0a78daf2"
+          "size_bytes": 27812,
+          "sha256": "a99277db03a178f8f5e6e55e46a72b899c79d81281b4db580eb57ed82f3f9570"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_138.webp",
-          "size_bytes": 37916,
-          "sha256": "bad31e582f35c667b431d3521ea34f7dd2e3a29dbf288647cce9d142771d4607"
+          "size_bytes": 27350,
+          "sha256": "823b32cd93ad91940e08bdc51680536e7e6df81fc1a797efc7f76dd73d0e4f40"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_139.webp",
-          "size_bytes": 37584,
-          "sha256": "e0d7b431853eff692f51dcde8a52d91dc0e31e00a326a68eba7e65bf06d26bbf"
+          "size_bytes": 26942,
+          "sha256": "99c8c4e8f45f76491dc90187f843e7792f05b1fc07e2fd039f00f993525776b7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_14.webp",
-          "size_bytes": 37144,
-          "sha256": "48ead3175a6071fc01480f24d04c9bf9e37882d30f144b4fbbf010b191e38f3a"
+          "size_bytes": 27436,
+          "sha256": "bfa9752850e9133d5298bd35e3495f487223e2c25a1b55f73c7a5b081bfd46b0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_140.webp",
-          "size_bytes": 37190,
-          "sha256": "5a3eacd44f106580ad18e9871e77a6889563f57314c47c4a7878bbaa9e403d1d"
+          "size_bytes": 26932,
+          "sha256": "6e3615ca41f4277faa0392cb7c15940c5d1ad8c40e52d99867ec9e3cbe582909"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_141.webp",
-          "size_bytes": 37330,
-          "sha256": "2b87678d4e30047edccf306e4aa7cc967a81e59ac5ccf0e641fecadee94877b4"
+          "size_bytes": 26888,
+          "sha256": "359529ef4678b06c9e8ffb79ae27068022cf132382ba8747db5bb0713314ec02"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_142.webp",
-          "size_bytes": 37944,
-          "sha256": "2e85b29ea6538ee401f93732ca5f2ddf130e3d8e010c6ddb51ee915745a7ab2b"
+          "size_bytes": 27104,
+          "sha256": "153855bbf2ea91a6325688770dde3b2cde363dafd925e84e2c806156e9e01f07"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_143.webp",
-          "size_bytes": 37132,
-          "sha256": "208e32c549e399d96625e5c355406569496da687ce631708409808265d52f4da"
+          "size_bytes": 27232,
+          "sha256": "ebb4e3fe529d6198f9cbe020a97462cabf44e62d9a8d30fa3c75e3ca218b3d11"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_144.webp",
-          "size_bytes": 36888,
-          "sha256": "d171a8b8dab9d058208bb955817ea58a9cfaad3350e5d63c573720e03869e1a1"
+          "size_bytes": 27364,
+          "sha256": "601857d832627a4e259fe92127207f427cbc4e670e9af20e6440ab31fa642486"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_145.webp",
-          "size_bytes": 37062,
-          "sha256": "0803feefd7e40972ee79f606c10693b3d4c35aa349b627af6e7ea2b70fd1bbd6"
+          "size_bytes": 27436,
+          "sha256": "bfa9752850e9133d5298bd35e3495f487223e2c25a1b55f73c7a5b081bfd46b0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_146.webp",
-          "size_bytes": 37144,
-          "sha256": "48ead3175a6071fc01480f24d04c9bf9e37882d30f144b4fbbf010b191e38f3a"
+          "size_bytes": 28238,
+          "sha256": "7142467bb81106cae3e405b4ca416ee0080a1596d7f7661e5b8b67c6123b1c4f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_147.webp",
-          "size_bytes": 37226,
-          "sha256": "5ff23329c22d3e68eb26fafc264d7287a5ccfa9898b57b58d13252a48bcd13eb"
+          "size_bytes": 28818,
+          "sha256": "e38ec638c2d23465ab3f96224ca9126c45d8a42679ff93e96d5cec6dc950cb80"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_148.webp",
-          "size_bytes": 37288,
-          "sha256": "00feb1855c42dc45f59749bd26de374b29de201968cc59b176d8bd9d632ef655"
+          "size_bytes": 29276,
+          "sha256": "284d2cf51e4becfc74c4a45d164ab3651338d5cda91c3639d9af4b8e5f29db57"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_149.webp",
-          "size_bytes": 37378,
-          "sha256": "18566d054d7c56fc71078e430b86a3d0d1767eec13e7e8b0e398f0e6944d2cb9"
+          "size_bytes": 30550,
+          "sha256": "97ce4ce5307d00e0646f5f4d137c5db6803539d6576b60415c85a26a19268a3a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_15.webp",
-          "size_bytes": 37062,
-          "sha256": "0803feefd7e40972ee79f606c10693b3d4c35aa349b627af6e7ea2b70fd1bbd6"
+          "size_bytes": 27364,
+          "sha256": "601857d832627a4e259fe92127207f427cbc4e670e9af20e6440ab31fa642486"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_150.webp",
-          "size_bytes": 37630,
-          "sha256": "ea860796d38e3157ab2d24ce27b34ef8da530b0e0c1f7f17e113c505a595a495"
+          "size_bytes": 32508,
+          "sha256": "dc983036b81d47f0497100c15597aa6dc2c89452f6f5c5c53f3922a9add86c8d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_151.webp",
-          "size_bytes": 37486,
-          "sha256": "9dae39eb03a3832add948650ac163618abe390193a6ba404aaf60b2b59951be1"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_152.webp",
-          "size_bytes": 37628,
-          "sha256": "c55484efd9b189b0725e312b8455c087fabfa20f0d1e7bd68e4e22ca347909ae"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_153.webp",
-          "size_bytes": 37986,
-          "sha256": "33af43268df28dbe700683a72b70780267788bc304c6c623611b358d3b426a3b"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_154.webp",
-          "size_bytes": 38036,
-          "sha256": "de994f595cc955498837383e41d09af1437708a14a69d1b9bb6e6fa74fd9ef31"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_155.webp",
-          "size_bytes": 38254,
-          "sha256": "c6eb54517d70a800b915e2f129803beaa0a6fa578d42de71dad3f2df70ebd532"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_156.webp",
-          "size_bytes": 38374,
-          "sha256": "66f977fa694ca7ceb4440d1861d9b890594c130e3a5871778ebd837db42375b0"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_157.webp",
-          "size_bytes": 38468,
-          "sha256": "784ae19596df50ad01a4624185a6a8834eb6e3b1775db720253354b657e1ec62"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_158.webp",
-          "size_bytes": 38950,
-          "sha256": "3186485f0f2062184a906f5fff7af71735dba54296b95e5535d5c4b2e76093c9"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_159.webp",
-          "size_bytes": 39284,
-          "sha256": "994a13d67fc58db25ab12b67c52cdeec13911896e0282534fd5676fd625d950b"
+          "size_bytes": 34206,
+          "sha256": "5c006637a851e91ec1b23a4d66477d258d689fd8ca0dbfe4e96144717c5f60f1"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_16.webp",
-          "size_bytes": 36888,
-          "sha256": "d171a8b8dab9d058208bb955817ea58a9cfaad3350e5d63c573720e03869e1a1"
+          "size_bytes": 27232,
+          "sha256": "ebb4e3fe529d6198f9cbe020a97462cabf44e62d9a8d30fa3c75e3ca218b3d11"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_17.webp",
-          "size_bytes": 37132,
-          "sha256": "208e32c549e399d96625e5c355406569496da687ce631708409808265d52f4da"
+          "size_bytes": 27104,
+          "sha256": "153855bbf2ea91a6325688770dde3b2cde363dafd925e84e2c806156e9e01f07"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_18.webp",
-          "size_bytes": 37944,
-          "sha256": "2e85b29ea6538ee401f93732ca5f2ddf130e3d8e010c6ddb51ee915745a7ab2b"
+          "size_bytes": 26888,
+          "sha256": "359529ef4678b06c9e8ffb79ae27068022cf132382ba8747db5bb0713314ec02"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_19.webp",
-          "size_bytes": 37330,
-          "sha256": "2b87678d4e30047edccf306e4aa7cc967a81e59ac5ccf0e641fecadee94877b4"
+          "size_bytes": 26932,
+          "sha256": "6e3615ca41f4277faa0392cb7c15940c5d1ad8c40e52d99867ec9e3cbe582909"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_20.webp",
-          "size_bytes": 37190,
-          "sha256": "5a3eacd44f106580ad18e9871e77a6889563f57314c47c4a7878bbaa9e403d1d"
+          "size_bytes": 26942,
+          "sha256": "99c8c4e8f45f76491dc90187f843e7792f05b1fc07e2fd039f00f993525776b7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_21.webp",
-          "size_bytes": 37584,
-          "sha256": "e0d7b431853eff692f51dcde8a52d91dc0e31e00a326a68eba7e65bf06d26bbf"
+          "size_bytes": 27350,
+          "sha256": "823b32cd93ad91940e08bdc51680536e7e6df81fc1a797efc7f76dd73d0e4f40"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_22.webp",
-          "size_bytes": 37916,
-          "sha256": "bad31e582f35c667b431d3521ea34f7dd2e3a29dbf288647cce9d142771d4607"
+          "size_bytes": 27812,
+          "sha256": "a99277db03a178f8f5e6e55e46a72b899c79d81281b4db580eb57ed82f3f9570"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_23.webp",
-          "size_bytes": 38546,
-          "sha256": "67d0396603c998f240d3b3c0559537d7fc9e1136ecec8298f92f5a5a0a78daf2"
+          "size_bytes": 29116,
+          "sha256": "b30729319e4291cbcc3f719e2ba107f3269cae5adfc3e2f2f22ee1bba2ef0629"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_24.webp",
-          "size_bytes": 39372,
-          "sha256": "19e422f6a28ff7f67aaf4f14970e6809667cd0fe448898e3b9ddc4b6a5b4d26c"
+          "size_bytes": 32202,
+          "sha256": "6ac1bfb169fa61b7e0e2836a9be7fd880918fcf90d1998fba5028deca9b5be07"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_25.webp",
-          "size_bytes": 39774,
-          "sha256": "17d0fdec23da09a6c1e5273b2f0c2005a65751d6a7ea1b7635577ebd3e1e3d6d"
+          "size_bytes": 30280,
+          "sha256": "f69a5d90f8e6c54742f6c96a9744383348ca9e1f1e872dbb4a207397028dbaa7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_26.webp",
-          "size_bytes": 40948,
-          "sha256": "4009eb411fbbcf5590351dae9fe462d773d2ac224f0b435750fb5be64754adc3"
+          "size_bytes": 28668,
+          "sha256": "1814b1da71c4b904247c2e6c6ee333b7a97f70a0cc664aa044ed1f7744afd2ce"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_27.webp",
-          "size_bytes": 42144,
-          "sha256": "1ffd1dc5dd1ccf8130b5f7ed8a784786a3d8ff2381f3279c3aaf306c5b4097b8"
+          "size_bytes": 27758,
+          "sha256": "2e1b8ea4212df1e0621331bca63264afb6a949dab703a3cb7c6f08eb082ce7bb"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_28.webp",
-          "size_bytes": 44038,
-          "sha256": "1f976534f356deab2032a9592db619df2b087ba6285be05aa89ec7142990f760"
+          "size_bytes": 27422,
+          "sha256": "74b065929da0f16d7e5867e33baa936d25efe708bc21e92849baf4e5591c46fb"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_29.webp",
-          "size_bytes": 42292,
-          "sha256": "bf7a82682f6c633fe1e1b650808ba20129e5baab280d177970ce2fb42146c5a4"
+          "size_bytes": 26708,
+          "sha256": "85442d340ea477eb00e77f1f2f8b60371b0c627fcb1e30c40d9aba5d67ab68c3"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_30.webp",
-          "size_bytes": 42026,
-          "sha256": "fdfa16d777f806ebfd3bb1ad79776a0991cfb8c657af6efa9d52b24355248073"
+          "size_bytes": 26690,
+          "sha256": "2ddd1d5c7d6547e21750848b4e2ece7729bdd1c5fbf0d89014223bfe3d7badea"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_31.webp",
-          "size_bytes": 41028,
-          "sha256": "9c40514cd49af8e35e4566ab0a8950d874044f73177395765a33632a377d3714"
+          "size_bytes": 26956,
+          "sha256": "c9ba60aa8ebf02af7fa56dc23f930d0685c50d72403dc4762cda20288813f34a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_32.webp",
-          "size_bytes": 39910,
-          "sha256": "caace2ab7e7bdb0f7108a8cb6feb7d5cf5f6e27bace6e5bce790ce4d204d56db"
+          "size_bytes": 27402,
+          "sha256": "c3e22cd27797a5048729f73a314a3206b1207625bb4c7db05d532cfad648aa18"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_33.webp",
-          "size_bytes": 39332,
-          "sha256": "c82800ecba32243003c0076c141afb4315db620f3f28d12f1e0d7378ec7918de"
+          "size_bytes": 28180,
+          "sha256": "6ecf8d3bd68f1308f515a6bfd3e151e4176ab496e39a1d7b377d4e05020cad07"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_34.webp",
-          "size_bytes": 38944,
-          "sha256": "420dee5023972a0414bfadc949aa14f686425c330cc9705776920c658926ff9e"
+          "size_bytes": 29616,
+          "sha256": "c61e5b7bfe78386eca5c6f8a03721c7fa99736d10e257ecf87b3af0298560d83"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_35.webp",
-          "size_bytes": 38114,
-          "sha256": "d0b2006f7a6884db3532ffc7c0c7f4f243ab46dea38352bf9ea69de71ce67b86"
+          "size_bytes": 32336,
+          "sha256": "80922e1043979af9fa282da962d3efaeaae96a48c2cdfbff3d425423a9547938"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_36.webp",
-          "size_bytes": 37248,
-          "sha256": "d34fbbe87c3ff2efe3561089c2b64a7d60f024f1b7dbf776a46a023bb075abe2"
+          "size_bytes": 28760,
+          "sha256": "338eef77bbff0db83250891fb9c96285e4ef5ce974b936cf87fc6aa5d839b553"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_37.webp",
-          "size_bytes": 36728,
-          "sha256": "3006d342263c062bb3f195dd0c01e26ef3b610d02cf88f72ff590d12c3aa7072"
+          "size_bytes": 26746,
+          "sha256": "f063b7873741a4d59642cc5e56fdb4cef2631d014f3e13c99d11effb1c8edaaf"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_38.webp",
-          "size_bytes": 36294,
-          "sha256": "9f48c64f4935301bcfb18cc673cab85a3931fa5d7d619ab24267c327123a26be"
+          "size_bytes": 25974,
+          "sha256": "ab081de53663f9fc34670f2196c93be8e63fe1d8b180ddab874381784296e810"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_39.webp",
-          "size_bytes": 36054,
-          "sha256": "55d5cecb80cae2e73b4ef2d026d42d41cc74387e32ada086937160ed45474113"
+          "size_bytes": 25620,
+          "sha256": "9473fd1517d35f4964d20b677aec12f76211806b1cde3160e84c8e8c7d7e9612"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_40.webp",
-          "size_bytes": 35388,
-          "sha256": "e88cc76528033e69d21cef93f568617b8cfcabbeb8dda1ce78b361db7ff93c77"
+          "size_bytes": 25292,
+          "sha256": "7efa5794e448296c9cdc577044ac74fae624f240f84f78445dfca37c7129f7de"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_41.webp",
-          "size_bytes": 34880,
-          "sha256": "1cd12ff3d1a6d831cbf5fed1c3cfc6e18be5cd54e560e64c08e182042bd0cc53"
+          "size_bytes": 25240,
+          "sha256": "d1ef595539f07937afb1d9e6d479549018214f6da3dbac57b6a1a23006cfb5b7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_42.webp",
-          "size_bytes": 34470,
-          "sha256": "e7452cd72fb5d864f7bddb4a5a325c421d722e0ab492fb0b344af5e0a04ab063"
+          "size_bytes": 25126,
+          "sha256": "bb8ea867f61137c7368b02bfb718eb74b3f6a95f73b2bfa997da39cb79b97528"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_43.webp",
-          "size_bytes": 34322,
-          "sha256": "8e3e7ae62ee0ff5fff03e5a66ae591ea48680326611308a472e18f810209ed61"
+          "size_bytes": 25788,
+          "sha256": "6635f71d589e2403f6de75ee5b2b3daea7cd106c21644def2264ed336f0cfeaa"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_44.webp",
-          "size_bytes": 34044,
-          "sha256": "18a24d58cc98f29fa9bffec8e457d8fdc71d89c4a8126a172cc19c78ad703199"
+          "size_bytes": 26802,
+          "sha256": "8a358599ab1a436644810427f61541d00ea36a6cc181c8460b6d1e596120386d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_45.webp",
-          "size_bytes": 33628,
-          "sha256": "f0c7c9fcd9c18678a8e062524b653adc5a1be928dd73e4e9b8d20a4fecc4a2f4"
+          "size_bytes": 29906,
+          "sha256": "6fc1356680e342ab1b84544913803a09c22ec544bc4b780d6482af778b244da4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_46.webp",
-          "size_bytes": 33488,
-          "sha256": "565985753743ca4d306adfbc1108289889310e22b5ce2a46fb079cb65fc2a9fd"
+          "size_bytes": 29970,
+          "sha256": "9fe068dccd292d28ff074fdedf6a70d729f332b837ce2950946e40627c20b0b0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_47.webp",
-          "size_bytes": 33524,
-          "sha256": "a0a7451d535c862bd61aee8d1e5765dd46a2b018f5a47291e46ccddcd156b2c5"
+          "size_bytes": 27622,
+          "sha256": "89a473dee133de6052054026caf3fbc198603da8103c4c263f99737aee767772"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_48.webp",
-          "size_bytes": 33250,
-          "sha256": "eb75ec6f61fe0542b03bef39f5ffe48617bef355adeb5b448b38af7582eafd97"
+          "size_bytes": 26740,
+          "sha256": "e6d50a2816216e41258265feda561235c3f4bfadbac53917b6bdf34dc74942c4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_49.webp",
-          "size_bytes": 33432,
-          "sha256": "c66b10eb537356a605695195094095e601d4cbfcef009fe37364df0daf17e9ad"
+          "size_bytes": 25834,
+          "sha256": "fc0fce32d592a498f1039e997b99be2318d53c69898a818e1a180759d412ec95"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_50.webp",
-          "size_bytes": 33176,
-          "sha256": "1d109c92bc64413f2885fcbd5dd7449883b71551148c91c64f659bc07c0ca721"
+          "size_bytes": 25220,
+          "sha256": "80cc67b44c88ec4f51c523bb6d4e8b2f2bc160cabebeb8096c55c4a57fb7406e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_51.webp",
-          "size_bytes": 33102,
-          "sha256": "2d558735a64f68b4b4880544f3524cd10f49375b5dbde543ad126dd8861e6722"
+          "size_bytes": 25094,
+          "sha256": "4e468edb0ceba36f5757c123aa478983fdd1c9e1e76d29d0399f98fcf3cb38af"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_52.webp",
-          "size_bytes": 33220,
-          "sha256": "b66f262303288edeb232815fc07b2d13f1df0acfad2c6fddcb40b3ed2ca78e26"
+          "size_bytes": 25062,
+          "sha256": "4ee1411618ae021a989006ace025250f5481ff69c5b91f78d9661f2fbd9ad45b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_53.webp",
-          "size_bytes": 33198,
-          "sha256": "6f1bf735fff5017ff60f897fae6bb4776482888ccfd4d40f4ca2cdc196ec6203"
+          "size_bytes": 25664,
+          "sha256": "a39ad28684798415df185b94647e147b0db80bb59015620a7b00211aeef3c084"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_54.webp",
-          "size_bytes": 33408,
-          "sha256": "3a3dbc8cee0f82177f6183d8cd04435149ab20e2e27f377bf1aca488caea65f6"
+          "size_bytes": 26336,
+          "sha256": "eb9e45806f465f41c45ebebf3a0c6fea01f1273c869f57114047e1f702cc9e1b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_55.webp",
-          "size_bytes": 33548,
-          "sha256": "9ea570f9fe8dcbd88cfefd37d023dfdd8308246dd9a358769eb29d4298da70bb"
+          "size_bytes": 27228,
+          "sha256": "b6113cc54c3420b32bd06f82dbfa24889a2e7e575347f52036741d4ef1a1bd90"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_56.webp",
-          "size_bytes": 33774,
-          "sha256": "0dde16b6f81a5148f209014634ebee3b69a1073152406f67f467dcdb27ede009"
+          "size_bytes": 28786,
+          "sha256": "938006f80a39a8c81e07523b2aa790b6010321218c9c3b189e34f0e8e35c9b1d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_57.webp",
-          "size_bytes": 33840,
-          "sha256": "978637069b841567390012d9c8f63b6baad9f6c262a39bda0413f33057307cc6"
+          "size_bytes": 30108,
+          "sha256": "e8290ca892f928e2ae1722a6410e83b8e1c806aee39cd1dcb5f903b00abb03ef"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_58.webp",
-          "size_bytes": 34144,
-          "sha256": "36de74698b895637bdffe960c8f7babfa697e3bfd850c37d08a907aa94326404"
+          "size_bytes": 26182,
+          "sha256": "be7dd064f44a1938c47455b4a33ddc94fa47078caf99e03adabeb2d74f996f06"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_59.webp",
-          "size_bytes": 34172,
-          "sha256": "0f06f5231e567646cd79864accee785193ba208fe033018262d166876fa7745a"
+          "size_bytes": 24834,
+          "sha256": "5160f4bd363ea610461c7e0c5686b152229c7d5f18d0248f1c4df80b37e6f2f4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_60.webp",
-          "size_bytes": 34266,
-          "sha256": "34b0956db213e907c673220b6ee8cb26d4db7363f28823fd360f9764b151628c"
+          "size_bytes": 23750,
+          "sha256": "378c5a0547a0eddcac747edde158dc343b7214e95df2f821da52c2553c9c088d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_61.webp",
-          "size_bytes": 34546,
-          "sha256": "bceb067b679d1449879e63ecc76a2fd31448f02b94952993bb0c12b2b6121019"
+          "size_bytes": 23786,
+          "sha256": "ab5dd94d07d434bb4a9dfd4b2989dee2f009dbe8ddcb6aa3b69db710fc38bf63"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_62.webp",
-          "size_bytes": 34856,
-          "sha256": "f543df604a625c40beccc6b737f9c5b1e39e78742ddec1e30337f1d74678d644"
+          "size_bytes": 23508,
+          "sha256": "a117fb003528fc6f14e572366989f972ff6032c7bed1325d86d46a55f5f12a7e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_63.webp",
-          "size_bytes": 35204,
-          "sha256": "10199160033b2cd30f3a570419a40f1ae4b608a92ecd687edbaf502e955bb463"
+          "size_bytes": 23432,
+          "sha256": "3e858e3a274b7b32d6d724c5f77eb18dfd95421a7ff1d9b8a5208effa98b010f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_64.webp",
-          "size_bytes": 35164,
-          "sha256": "aaa4dd9d146110b4601d7804a36d02901d785243e46a8a6a8954e510b7235ea4"
+          "size_bytes": 23660,
+          "sha256": "4259403d955f33d4879d20a39164705bba994c756a46a834007ed7490594dcce"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_65.webp",
-          "size_bytes": 35472,
-          "sha256": "f59e226e2b68a07faa12ad7ce7980be5e7630486a0a322ec94b156d510dcd84d"
+          "size_bytes": 23336,
+          "sha256": "8e9a3912329b1ed1085f14638f5193e9138bedb5a26d763ac30e577c84d56e16"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_66.webp",
-          "size_bytes": 35792,
-          "sha256": "a632c6ca17ece4cf9532457616378a59591b7474bfdb7ef1c8690ff6fd54973a"
+          "size_bytes": 23542,
+          "sha256": "deae3291b745f77afaa38cd2853790acb673b298b9c85857cbb9068a5849c4bf"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_67.webp",
-          "size_bytes": 35956,
-          "sha256": "015a69de3a9b388564e3cfc365206a1e0461beb2c2ac83d3b9a63f1a0eee6094"
+          "size_bytes": 23678,
+          "sha256": "6a05ffbd7ab049c4e25d369e8d8416d6ed20293261f544e7f4f0ef762af30588"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_68.webp",
-          "size_bytes": 36246,
-          "sha256": "e315bcde14ae2b1fae0fbcb3b9fdf40e544c2292dfcc3087d1cd02700c7f8fab"
+          "size_bytes": 23844,
+          "sha256": "7ba9838289568fc52b7c2c4e392e677feb93b298c722c19f2dc0e0d0c0894806"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_69.webp",
-          "size_bytes": 36276,
-          "sha256": "cad2c6685fcad830fdf8b3885cc27606dd77acc20e87a811ade391cb28497433"
+          "size_bytes": 24396,
+          "sha256": "f750d55e67e23c3ea370080049cba6d51587266eb674038a42ab23a494747ae5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_70.webp",
-          "size_bytes": 36398,
-          "sha256": "c9f9dc6c23079ab82c5ca8ffac3f30f42f051c23b94246a27bbc31deb71ef546"
+          "size_bytes": 24994,
+          "sha256": "b159acb018973dcb6acde61ca123e8a61d702b733baf91f90b5f828100e2d692"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_71.webp",
-          "size_bytes": 36618,
-          "sha256": "906b4dfaa347b8ce7546a40232081c1b3afcfdd523c080f886d5089dc3911d9b"
+          "size_bytes": 25472,
+          "sha256": "554b5b8ac7810dc8207eafeda7d4a4342b9d7ca058b9f2579e244eea63aa55bb"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_72.webp",
-          "size_bytes": 36926,
-          "sha256": "205236b5d6e07475fbc31c173893a1a74deedc7beef97e03ec5ffc1de06eab01"
+          "size_bytes": 26060,
+          "sha256": "ff4b26c2ded62b45004e885d642edadc0ab66481c5a7f7793083b90e9a8a9052"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_73.webp",
-          "size_bytes": 37408,
-          "sha256": "fd8b7a03bf28f3bbdfcfa0a8616be6cc0627e1fa498b90c3d1ef5271a5f5c52c"
+          "size_bytes": 27094,
+          "sha256": "ada810d97e55c8f25e6b1d71a726aaf40cef18fabe852b3680ba9124e0ae85c7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_74.webp",
-          "size_bytes": 37394,
-          "sha256": "a24794df1d7c78833e33ef2777a1772739c1b7fe58e51cf167230478ddd68c1f"
+          "size_bytes": 28806,
+          "sha256": "0597720c6991d01ccfa1aff4d0aed9fc907bfdf6f252f9207d62ed914ecbac54"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_75.webp",
-          "size_bytes": 38034,
-          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+          "size_bytes": 29310,
+          "sha256": "f9c3ed12edabd2bf954d2bf9dc9d9b69f1e77d41a517bface0083b1ae88cc6ed"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_76.webp",
-          "size_bytes": 38034,
-          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+          "size_bytes": 30826,
+          "sha256": "e7e126226341b8a6b90def94fa771fd0ee8657a5abb1a2c8217531f88081ae06"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_77.webp",
-          "size_bytes": 38046,
-          "sha256": "256c04fd87d26f7233504cbd1c5e3552fc1c649887893426b529f7729d580528"
+          "size_bytes": 31100,
+          "sha256": "f60a97155e24fc6d394f1dccd4a8ef30cadbdcae45f844ed687e037086f5be2c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_78.webp",
-          "size_bytes": 38294,
-          "sha256": "7c245009e48e5d80f138a2afeebbe0c261c5fbd63cfc504fb8c8639746c6855a"
+          "size_bytes": 31154,
+          "sha256": "a6a383b70a39585ab796eb8f116776ec076a437a22dac6f6164b38d55a07744e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_79.webp",
-          "size_bytes": 38730,
-          "sha256": "30d3b8a1b27725f50d6964674affc4c0fb3a62ef94d088aefd2b3e226bf8e68b"
+          "size_bytes": 31154,
+          "sha256": "a6a383b70a39585ab796eb8f116776ec076a437a22dac6f6164b38d55a07744e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_80.webp",
-          "size_bytes": 39060,
-          "sha256": "a6646dffaf0776254654934e1b485ea3c28457df3097bc9aa2c76ddcf9dc2dcf"
+          "size_bytes": 31154,
+          "sha256": "a6a383b70a39585ab796eb8f116776ec076a437a22dac6f6164b38d55a07744e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_81.webp",
-          "size_bytes": 38730,
-          "sha256": "30d3b8a1b27725f50d6964674affc4c0fb3a62ef94d088aefd2b3e226bf8e68b"
+          "size_bytes": 31154,
+          "sha256": "a6a383b70a39585ab796eb8f116776ec076a437a22dac6f6164b38d55a07744e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_82.webp",
-          "size_bytes": 38294,
-          "sha256": "7c245009e48e5d80f138a2afeebbe0c261c5fbd63cfc504fb8c8639746c6855a"
+          "size_bytes": 31100,
+          "sha256": "f60a97155e24fc6d394f1dccd4a8ef30cadbdcae45f844ed687e037086f5be2c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_83.webp",
-          "size_bytes": 38046,
-          "sha256": "256c04fd87d26f7233504cbd1c5e3552fc1c649887893426b529f7729d580528"
+          "size_bytes": 30826,
+          "sha256": "e7e126226341b8a6b90def94fa771fd0ee8657a5abb1a2c8217531f88081ae06"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_84.webp",
-          "size_bytes": 38034,
-          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+          "size_bytes": 29310,
+          "sha256": "f9c3ed12edabd2bf954d2bf9dc9d9b69f1e77d41a517bface0083b1ae88cc6ed"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_85.webp",
-          "size_bytes": 38034,
-          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+          "size_bytes": 28806,
+          "sha256": "0597720c6991d01ccfa1aff4d0aed9fc907bfdf6f252f9207d62ed914ecbac54"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_86.webp",
-          "size_bytes": 37394,
-          "sha256": "a24794df1d7c78833e33ef2777a1772739c1b7fe58e51cf167230478ddd68c1f"
+          "size_bytes": 27094,
+          "sha256": "ada810d97e55c8f25e6b1d71a726aaf40cef18fabe852b3680ba9124e0ae85c7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_87.webp",
-          "size_bytes": 37408,
-          "sha256": "fd8b7a03bf28f3bbdfcfa0a8616be6cc0627e1fa498b90c3d1ef5271a5f5c52c"
+          "size_bytes": 26060,
+          "sha256": "ff4b26c2ded62b45004e885d642edadc0ab66481c5a7f7793083b90e9a8a9052"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_88.webp",
-          "size_bytes": 36926,
-          "sha256": "205236b5d6e07475fbc31c173893a1a74deedc7beef97e03ec5ffc1de06eab01"
+          "size_bytes": 25472,
+          "sha256": "554b5b8ac7810dc8207eafeda7d4a4342b9d7ca058b9f2579e244eea63aa55bb"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_89.webp",
-          "size_bytes": 36618,
-          "sha256": "906b4dfaa347b8ce7546a40232081c1b3afcfdd523c080f886d5089dc3911d9b"
+          "size_bytes": 24994,
+          "sha256": "b159acb018973dcb6acde61ca123e8a61d702b733baf91f90b5f828100e2d692"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_90.webp",
-          "size_bytes": 36398,
-          "sha256": "c9f9dc6c23079ab82c5ca8ffac3f30f42f051c23b94246a27bbc31deb71ef546"
+          "size_bytes": 24396,
+          "sha256": "f750d55e67e23c3ea370080049cba6d51587266eb674038a42ab23a494747ae5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_91.webp",
-          "size_bytes": 36276,
-          "sha256": "cad2c6685fcad830fdf8b3885cc27606dd77acc20e87a811ade391cb28497433"
+          "size_bytes": 23844,
+          "sha256": "7ba9838289568fc52b7c2c4e392e677feb93b298c722c19f2dc0e0d0c0894806"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_92.webp",
-          "size_bytes": 36246,
-          "sha256": "e315bcde14ae2b1fae0fbcb3b9fdf40e544c2292dfcc3087d1cd02700c7f8fab"
+          "size_bytes": 23678,
+          "sha256": "6a05ffbd7ab049c4e25d369e8d8416d6ed20293261f544e7f4f0ef762af30588"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_93.webp",
-          "size_bytes": 35956,
-          "sha256": "015a69de3a9b388564e3cfc365206a1e0461beb2c2ac83d3b9a63f1a0eee6094"
+          "size_bytes": 23542,
+          "sha256": "deae3291b745f77afaa38cd2853790acb673b298b9c85857cbb9068a5849c4bf"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_94.webp",
-          "size_bytes": 35792,
-          "sha256": "a632c6ca17ece4cf9532457616378a59591b7474bfdb7ef1c8690ff6fd54973a"
+          "size_bytes": 23336,
+          "sha256": "8e9a3912329b1ed1085f14638f5193e9138bedb5a26d763ac30e577c84d56e16"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_95.webp",
-          "size_bytes": 35472,
-          "sha256": "f59e226e2b68a07faa12ad7ce7980be5e7630486a0a322ec94b156d510dcd84d"
+          "size_bytes": 23660,
+          "sha256": "4259403d955f33d4879d20a39164705bba994c756a46a834007ed7490594dcce"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_96.webp",
-          "size_bytes": 35164,
-          "sha256": "aaa4dd9d146110b4601d7804a36d02901d785243e46a8a6a8954e510b7235ea4"
+          "size_bytes": 23432,
+          "sha256": "3e858e3a274b7b32d6d724c5f77eb18dfd95421a7ff1d9b8a5208effa98b010f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_97.webp",
-          "size_bytes": 35204,
-          "sha256": "10199160033b2cd30f3a570419a40f1ae4b608a92ecd687edbaf502e955bb463"
+          "size_bytes": 23508,
+          "sha256": "a117fb003528fc6f14e572366989f972ff6032c7bed1325d86d46a55f5f12a7e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_98.webp",
-          "size_bytes": 34856,
-          "sha256": "f543df604a625c40beccc6b737f9c5b1e39e78742ddec1e30337f1d74678d644"
+          "size_bytes": 23786,
+          "sha256": "ab5dd94d07d434bb4a9dfd4b2989dee2f009dbe8ddcb6aa3b69db710fc38bf63"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_99.webp",
-          "size_bytes": 34546,
-          "sha256": "bceb067b679d1449879e63ecc76a2fd31448f02b94952993bb0c12b2b6121019"
+          "size_bytes": 23750,
+          "sha256": "378c5a0547a0eddcac747edde158dc343b7214e95df2f821da52c2553c9c088d"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_00.webp",
@@ -1466,808 +1466,808 @@
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_00.webp",
-          "size_bytes": 28146,
-          "sha256": "edf05b0e7f01de6ad6f5792292d574b3bf23f2fb91a70129181447a1d9b6c503"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_01.webp",
-          "size_bytes": 27748,
-          "sha256": "bf0423cc41e514f694d908795e1652f4d64fa0ed3b1f5500b56d10987581ced9"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_02.webp",
-          "size_bytes": 27308,
-          "sha256": "e776d3701b5fbe3f91adfc17e400fcdfde549f67accf3ee3dde2a68cfd964880"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_03.webp",
-          "size_bytes": 27072,
-          "sha256": "36e84813b300a347473190231479787583104173d13ca053809e43e53beca3b9"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_04.webp",
-          "size_bytes": 26384,
-          "sha256": "97232cf695c25b906ce61ead8096098f936d12e4e50fd52e74990b385ee4dd85"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_05.webp",
-          "size_bytes": 26410,
-          "sha256": "69719fabf9ab9f415d8901a9ebbdbe047c6d4ecb551c5c3775daf8994bf785c6"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_06.webp",
-          "size_bytes": 25832,
-          "sha256": "f878498a7121051db71d6084789a60e8d9ae65fb23ff25030b1550bf3745d9d1"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_07.webp",
-          "size_bytes": 25706,
-          "sha256": "bab08a954050286a02947c103feb6e50d62fc9a56c3ff9a57acb2a383bcad640"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_08.webp",
-          "size_bytes": 25724,
-          "sha256": "146ae0be85977c15af47b76d05c14f7f4b8a7ac763cc74a7f81bb7612dad2068"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_09.webp",
-          "size_bytes": 25260,
-          "sha256": "a215adaf45ee59c412a9e07711a123abd695d157ce940d3a804086c8c239ee2d"
+          "size_bytes": 32158,
+          "sha256": "fc9b3714034f075715c009115dc6eb0d67e3757dba03a8c392d09c0562cbc309"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_10.webp",
-          "size_bytes": 25062,
-          "sha256": "f451f0eca3319a42748affbe0c7ef069f4d0ee02f35186fce8ef820fea480941"
+          "size_bytes": 30120,
+          "sha256": "b00c503d1a6e247fc5c002b81c626f258ea22ad2113cf02401e39ec4c47b7100"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_100.webp",
-          "size_bytes": 30470,
-          "sha256": "04f3743d37e5ac83aed4a5acea461b254fa3c778ce7fd89736d4da9ed38c16f6"
+          "size_bytes": 28546,
+          "sha256": "7775bc5731a1ddf5f564f8fa1300e317abf6e154c4eb09afb86038178fcca851"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_101.webp",
-          "size_bytes": 30014,
-          "sha256": "b85188ec9f686a1ca85e2507d2fe04d314ef01134d49251881929f06b04aaea8"
+          "size_bytes": 30274,
+          "sha256": "1826369f5763221845aba87e886291a1a5ed7ad5aa755c11e9619b3373466a4e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_102.webp",
-          "size_bytes": 29444,
-          "sha256": "4dd408b03f8808c5cc5f7ee2622b8148e5f30122ca327573642d6b4b77bf8b1c"
+          "size_bytes": 35298,
+          "sha256": "d1037c48ff6a5703af168d3c99eff8c94b98b0a33aafda488a10214d1261177e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_103.webp",
-          "size_bytes": 28922,
-          "sha256": "4b01554ea2fde72018315949ea36b16123bb4f97da77d5f8d8805646efbdfa08"
+          "size_bytes": 33684,
+          "sha256": "dc0360020347073d3861ac7e8675d8844474de02d920dc5d49046e0cc697e758"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_104.webp",
-          "size_bytes": 28768,
-          "sha256": "a8cbf9460b5f420d5a4c3bb25c899a96bb40fd9d3982f397d2400477c0c40e02"
+          "size_bytes": 30712,
+          "sha256": "edc203889917e750b98e1d03eb181ec3b9ad936908f0651e7d14127e86c42fc0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_105.webp",
-          "size_bytes": 28416,
-          "sha256": "0c8af46849151d5d9705971fcc67dc59b4c9e8ded84c457e0b0424e8c921daed"
+          "size_bytes": 29340,
+          "sha256": "06d5ab9aa9bad4110081090ba6dc627eafa00d2a48a18dead3eabd473337dc2c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_106.webp",
-          "size_bytes": 28128,
-          "sha256": "6e2f0fdd2f700b2631bd1c28eaba0fa5e086c2ec66785f361fef7c3af7b48fa0"
+          "size_bytes": 28108,
+          "sha256": "a8b6e6b3c44fcbdd7a52eb0b9fce9d8954d0eaf6b71113843c28ef746886d816"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_107.webp",
-          "size_bytes": 27820,
-          "sha256": "452d5157c987bd832160a774025e66827cf06ca713e20239884670c2a3efd943"
+          "size_bytes": 27528,
+          "sha256": "c79ab47d80a815cb47d0196bf15dfb06e384f11e12e26c255bcaf7b67c192221"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_108.webp",
-          "size_bytes": 27572,
-          "sha256": "8059eb23d9a25143793e6b06fd20fc60699751d91186cec65b1031648f750c2f"
+          "size_bytes": 26956,
+          "sha256": "adcf53ee0ac2a53199b405b89f30ac5b80aa9ee415019eaea80f828e100b13ca"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_109.webp",
-          "size_bytes": 27464,
-          "sha256": "e07562a02cbd76baf5ddc56fd409a7fed42bc417feb87d7d0a3ea39b70ed5a4c"
+          "size_bytes": 27194,
+          "sha256": "8c17c0ef7949d7359f1887d7c525634ac63da859f847267cc6ca934c63f8a3c4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_11.webp",
-          "size_bytes": 25086,
-          "sha256": "8a8fbd52acc4860163e0742692d73f08ceb7cf09f7a968e7c5649041d16360d2"
+          "size_bytes": 28848,
+          "sha256": "f30519709168db56695e3da75beca6b3f60c9b5d8f26eaf34bac7ac2083d8c4e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_110.webp",
-          "size_bytes": 27242,
-          "sha256": "8ea8d24c4c7e934dae7724621e4f1324dcdcb719acc607b53a68517615ef0b1d"
+          "size_bytes": 27884,
+          "sha256": "9fe194441749b5b9af562857e4271198719906b14657676a37fa49fd5ebdcd09"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_111.webp",
-          "size_bytes": 27056,
-          "sha256": "fcc82d5729c8a6cca8a5648d798f7afe749bb1df15ae1889f314c984435234dd"
+          "size_bytes": 28744,
+          "sha256": "582f6b17cbeff3a97d023a64634799ee1fe2438eb5001ececd0aaf213784706f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_112.webp",
-          "size_bytes": 27080,
-          "sha256": "3762fb8c13cc300bb0484f1b901a991f14c157f4f89c392a10f40ae0b6697e08"
+          "size_bytes": 30324,
+          "sha256": "4abafdcdc9a9f22b1564e27cc8dc2da88601cfdee67cf28cca44d54ce80f8504"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_113.webp",
-          "size_bytes": 26808,
-          "sha256": "ba2ff8a6173359e17c08e5a213a55833b9a3644ee8b086c34825611d98449247"
+          "size_bytes": 33866,
+          "sha256": "ad6e203e85d692d17fed93a02acb85eb51f63795e811584f28cbce3d4e4148e7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_114.webp",
-          "size_bytes": 27080,
-          "sha256": "60cb769725292a0943d33ec9e8a50901e7a243fb3c8f7796458559e8be8df4ce"
+          "size_bytes": 33318,
+          "sha256": "d69fc562df8c3c927898203b3104440b5445373b47cf9afe65e983e71598372b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_115.webp",
-          "size_bytes": 27366,
-          "sha256": "2106285d11e3d10e9a32488e53819de9b69af4a130cdeff91203fc58db7a058a"
+          "size_bytes": 28950,
+          "sha256": "0c827135f02e14f741e28768dec2a93f9c8de198ad02851f6395b279a682d21e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_116.webp",
-          "size_bytes": 27222,
-          "sha256": "ef421e7a087fb311b8b6bfa15d6d8a20da0960556bdea302a8109ab7cdfd0683"
+          "size_bytes": 27296,
+          "sha256": "045dc4fa2dccb32e0ab3ee9e89c6225a4bcf8f4ae0c9503d27a700ec2ba69a12"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_117.webp",
-          "size_bytes": 26858,
-          "sha256": "c23c40816e197a655fb3e48f963a9f8dbdefff0b21722ec8c328dbe868c1bf9b"
+          "size_bytes": 26764,
+          "sha256": "8ff6f960704f6c07882b27f6d22a5933dcfe1fa621bb1cdcb298ab9e1ee9651b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_118.webp",
-          "size_bytes": 26610,
-          "sha256": "77c92c68d136b8bad8f635ef77e9f4f6197752b3347ffd7b2a1945b1c9fe288d"
+          "size_bytes": 25890,
+          "sha256": "7071a8747a00e478014ca2e097f1406d56785fc5881e13d135d82eac8add8193"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_119.webp",
-          "size_bytes": 27000,
-          "sha256": "7060fef62c9a30b914a7110e958cde9ca97f897e2922603608a115515a9f3699"
+          "size_bytes": 25628,
+          "sha256": "3cd7babd30f05d9a77f42984f6a6a7885774b26bb826841eb4bf7f61b9b88d47"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_12.webp",
-          "size_bytes": 25246,
-          "sha256": "fd1fdbfb27276fca2453d28e8428f50980d86f9b74aed43cd19d2f896cb33727"
+          "size_bytes": 27650,
+          "sha256": "d7e9acc3279e360fdc8b570956a21b77869f2779d60b0c91c9051fe476378a64"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_120.webp",
-          "size_bytes": 27402,
-          "sha256": "f6347b29cc91099912641b489623f0e913c5c9fe87045d3bc223f25f63804e33"
+          "size_bytes": 25322,
+          "sha256": "293554f11b890f190562799d8c0d428a299754335edd986f4bfeab962952730a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_121.webp",
-          "size_bytes": 27638,
-          "sha256": "8dc1de9e4e86ddb65e83ec593d0ff28bdc99ed5bd7e9c8457ff4b71c7da0caf4"
+          "size_bytes": 25126,
+          "sha256": "053f368426966f24d582576645098b8c7fbf55692c8dc04733720c3a2e5df5c2"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_122.webp",
-          "size_bytes": 28514,
-          "sha256": "2d4ef1a93f5179a6ba10c8ac44d4e7cf051cd7dea481e3b6883b906e17cdea4f"
+          "size_bytes": 26018,
+          "sha256": "0776eaf6ab6a98569407ea19483e318dea42b3fac101d5d7c4142561596c96d5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_123.webp",
-          "size_bytes": 29336,
-          "sha256": "79a52a3e03a87c67c47ecb3be8e7bd9921c012dd440f86b8c10ac107139292f1"
+          "size_bytes": 27998,
+          "sha256": "824457bf8c473f405ee85e0676d4752453c95071010a906d2b1d509ea092c8d6"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_124.webp",
-          "size_bytes": 28770,
-          "sha256": "4a94da773a9c2b1adf96580741277c0bfb3c353f3b261c99ee8341c4cfacc60f"
+          "size_bytes": 32394,
+          "sha256": "24e0cde69fedce6f55eba52950649ddd1adc9bdf59848fd8f0a7c083f55482ed"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_125.webp",
-          "size_bytes": 26162,
-          "sha256": "998beb0e6c07b5e10d341e203e18bf63a38398b65f5aef61a96e9ba734117a8e"
+          "size_bytes": 28330,
+          "sha256": "0b07618041e25bcc1a47c230ff34db2e68a50bbe41f6d9e405d3df995246964b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_126.webp",
-          "size_bytes": 25394,
-          "sha256": "bef034ac248f41dc37faa8e9e0018a77c3b0878f10859a0e816ea95c7d307679"
+          "size_bytes": 26004,
+          "sha256": "a12814500da6ccc2f28b18622ed0b7d766dbcfa29f176edeae5d9e92e64d4143"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_127.webp",
-          "size_bytes": 24618,
-          "sha256": "3c4f641033ae26157407cfd1f0373b1d20a92ad19dc241dea763706a0d392523"
+          "size_bytes": 25126,
+          "sha256": "c8f603bf33f8431a17d3d4877aafcc596756d5fa7b30ee6c56d054ffe457f62a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_128.webp",
-          "size_bytes": 24420,
-          "sha256": "b007588ec7a4c0bbca485fa980558547f194ff1456249847384b590a1b779f64"
+          "size_bytes": 24628,
+          "sha256": "f4d18ad7e294bada3a38e4db00a439bc01df01f2d23c57a9e23bcb5bcfd7593b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_129.webp",
-          "size_bytes": 24236,
-          "sha256": "f3491d156b33bfce2e965a95208693dbf6f5083186d1b033fd16f647bb1d4d28"
+          "size_bytes": 24594,
+          "sha256": "03e58a02bcc0e0b822709e11704f751055ac0d577759c232881c8763b371526c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_13.webp",
-          "size_bytes": 25468,
-          "sha256": "c620c1edd29164e5afc8acb4b6c8d2c7f4094acbb3aa28f28ac7338ffb7b9bcd"
+          "size_bytes": 26966,
+          "sha256": "78db44c7aa4e2b008e76ede2aff6a3200a881d5c4e24cd1bd5c1320cf64edf3f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_130.webp",
-          "size_bytes": 24210,
-          "sha256": "6dd498b8dba876ecca4064bff765865291262046bfdf7774aee55edbe9619491"
+          "size_bytes": 24568,
+          "sha256": "a6f4a6342c075e02efce16f2d41bc8957ab4f848d9d9e6b0c78a41430dcbcc61"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_131.webp",
-          "size_bytes": 24458,
-          "sha256": "6e3c5da6450db38b75f0c89118d11d0a452b7a1be3070b024dddb7812bc5a036"
+          "size_bytes": 24856,
+          "sha256": "3a92479665a098e41e2529fc669fda932b91b395d21307a0be9599ab56b897a3"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_132.webp",
-          "size_bytes": 25960,
-          "sha256": "66deb9d2ad76006cf4371dac852d5d6f41889027b22111ecfc9d81fe6eaee31f"
+          "size_bytes": 25866,
+          "sha256": "081a7181163661c4c191b66f604eb1ba03954a5ba1ac5105d84b943c0eb39d32"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_133.webp",
-          "size_bytes": 26710,
-          "sha256": "03573df94f9866bd0d3c2659fd7724707e932d2b72cdbc788c3f06690e29fd57"
+          "size_bytes": 27098,
+          "sha256": "392b05a0c9a8e063c5aa0a79d74bc6571cdcd80b2d900cd75a110042fe3156a9"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_134.webp",
-          "size_bytes": 26958,
-          "sha256": "629aea73783553a7e35ed45adb0305cc0c0feec98819467ac45b1f7261e1c468"
+          "size_bytes": 29742,
+          "sha256": "f33dceba9c8f6fa675591907f2d4c903fc1fa1a99aabb2044506b5416ba36f59"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_135.webp",
-          "size_bytes": 26892,
-          "sha256": "eac0016aec4e8af9b5ad459767b4286eb0dc795ac63a7771e64e7e722a8cfede"
+          "size_bytes": 33230,
+          "sha256": "47581a8a27cceed64fe063db90ff352a7b9fd27e56815aa082f41f059f129863"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_136.webp",
-          "size_bytes": 26882,
-          "sha256": "b65b2a76bd15472d34836364311df8674069a06c47574a8ce760e493e112ac0f"
+          "size_bytes": 29346,
+          "sha256": "c5bed2604e957328d395e17c5a5698531af28f4849b9d0df1b13dace60d35031"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_137.webp",
-          "size_bytes": 27298,
-          "sha256": "9e9773e797ac5d03c1bf153dae8d2b7021cbb1f15e388fc241a827defb76cfcc"
+          "size_bytes": 26778,
+          "sha256": "c69ddbbb8f467c052fe81457607dc2afd572e32c903ba02528f21519ec730946"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_138.webp",
-          "size_bytes": 27852,
-          "sha256": "5ec30d1503220f09b48b1c2ae416482afa2618f0aba9b53138152f3ff68db274"
+          "size_bytes": 25972,
+          "sha256": "7d381879bc51aadaf0334a044238621a07ee3c4d2cdf5b3b51de91b1ab201b44"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_139.webp",
-          "size_bytes": 28376,
-          "sha256": "94e28bb287b11d515e4e0daad11cba3f4bb09dab743282bb11b5b6f3262bbba2"
+          "size_bytes": 25342,
+          "sha256": "8058fa29d8277d6121b5ff666f83f6d6cc47d7931968ec5a4ce14480a622c024"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_14.webp",
-          "size_bytes": 25364,
-          "sha256": "d655120a56897e1c017264442b930f697feb46d50a1aff9c786922d0bb8b8e3b"
+          "size_bytes": 25806,
+          "sha256": "18202e2098e007ef1f21c60812fc5ffa83e5ef145a90d9c6124056c3c10e5199"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_140.webp",
-          "size_bytes": 29408,
-          "sha256": "5dd3e14e0e3b86b42b4fd2e2b64424bd58fac1259ec4bb08ce35ddf91b47c5dd"
+          "size_bytes": 25240,
+          "sha256": "849353177d0bd54072f9b3a2892df6d6a8f0265f5f0809bc6f9def24cd1a86a4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_141.webp",
-          "size_bytes": 29230,
-          "sha256": "e399aab861d806b4ef8b97d8e3518915ddb5e28def66c5bd637c65a92b3ca236"
+          "size_bytes": 25016,
+          "sha256": "d849d1fbe71b5f9b8acad4b7773c923acec71249e9f215ea3a30abcfc1c1bda5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_142.webp",
-          "size_bytes": 26896,
-          "sha256": "0160ef9b8c4a075cf47569f63a5c28834b39c2eeb331ad03513d7da92f967706"
+          "size_bytes": 25172,
+          "sha256": "0b41c98ead864c075dd6bb438d0f5c115ab2786922d0ceb8b8e62bdbabe51719"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_143.webp",
-          "size_bytes": 26106,
-          "sha256": "af32a3dd2e67d1da3475c0453b9a970372dfd0d0349ce7f5a9f4771656b4bd12"
+          "size_bytes": 25356,
+          "sha256": "67690bdf71890c262cd5bac25cc8275642987eaa81e2c6f5d4eddd79546d8adf"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_144.webp",
-          "size_bytes": 25698,
-          "sha256": "5bf02d03ff4feb0251d51b9179e0bf4e0156189bdb94a439fef3537f65f2eb09"
+          "size_bytes": 25618,
+          "sha256": "85a1925dd0b1003282623fdf999ea2b89579cae7472d3eca886a547dd451d50e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_145.webp",
-          "size_bytes": 25406,
-          "sha256": "6c534e586d2d8231d8255c81237872c885bd6208260985973170daadb2809c04"
+          "size_bytes": 25806,
+          "sha256": "18202e2098e007ef1f21c60812fc5ffa83e5ef145a90d9c6124056c3c10e5199"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_146.webp",
-          "size_bytes": 25364,
-          "sha256": "d655120a56897e1c017264442b930f697feb46d50a1aff9c786922d0bb8b8e3b"
+          "size_bytes": 26966,
+          "sha256": "78db44c7aa4e2b008e76ede2aff6a3200a881d5c4e24cd1bd5c1320cf64edf3f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_147.webp",
-          "size_bytes": 25468,
-          "sha256": "c620c1edd29164e5afc8acb4b6c8d2c7f4094acbb3aa28f28ac7338ffb7b9bcd"
+          "size_bytes": 27650,
+          "sha256": "d7e9acc3279e360fdc8b570956a21b77869f2779d60b0c91c9051fe476378a64"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_148.webp",
-          "size_bytes": 25246,
-          "sha256": "fd1fdbfb27276fca2453d28e8428f50980d86f9b74aed43cd19d2f896cb33727"
+          "size_bytes": 28848,
+          "sha256": "f30519709168db56695e3da75beca6b3f60c9b5d8f26eaf34bac7ac2083d8c4e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_149.webp",
-          "size_bytes": 25086,
-          "sha256": "8a8fbd52acc4860163e0742692d73f08ceb7cf09f7a968e7c5649041d16360d2"
+          "size_bytes": 30120,
+          "sha256": "b00c503d1a6e247fc5c002b81c626f258ea22ad2113cf02401e39ec4c47b7100"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_15.webp",
-          "size_bytes": 25406,
-          "sha256": "6c534e586d2d8231d8255c81237872c885bd6208260985973170daadb2809c04"
+          "size_bytes": 25618,
+          "sha256": "85a1925dd0b1003282623fdf999ea2b89579cae7472d3eca886a547dd451d50e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_150.webp",
-          "size_bytes": 25062,
-          "sha256": "f451f0eca3319a42748affbe0c7ef069f4d0ee02f35186fce8ef820fea480941"
+          "size_bytes": 32158,
+          "sha256": "fc9b3714034f075715c009115dc6eb0d67e3757dba03a8c392d09c0562cbc309"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_151.webp",
-          "size_bytes": 25260,
-          "sha256": "a215adaf45ee59c412a9e07711a123abd695d157ce940d3a804086c8c239ee2d"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_152.webp",
-          "size_bytes": 25724,
-          "sha256": "146ae0be85977c15af47b76d05c14f7f4b8a7ac763cc74a7f81bb7612dad2068"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_153.webp",
-          "size_bytes": 25706,
-          "sha256": "bab08a954050286a02947c103feb6e50d62fc9a56c3ff9a57acb2a383bcad640"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_154.webp",
-          "size_bytes": 25832,
-          "sha256": "f878498a7121051db71d6084789a60e8d9ae65fb23ff25030b1550bf3745d9d1"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_155.webp",
-          "size_bytes": 26410,
-          "sha256": "69719fabf9ab9f415d8901a9ebbdbe047c6d4ecb551c5c3775daf8994bf785c6"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_156.webp",
-          "size_bytes": 26384,
-          "sha256": "97232cf695c25b906ce61ead8096098f936d12e4e50fd52e74990b385ee4dd85"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_157.webp",
-          "size_bytes": 27072,
-          "sha256": "36e84813b300a347473190231479787583104173d13ca053809e43e53beca3b9"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_158.webp",
-          "size_bytes": 27308,
-          "sha256": "e776d3701b5fbe3f91adfc17e400fcdfde549f67accf3ee3dde2a68cfd964880"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_159.webp",
-          "size_bytes": 27748,
-          "sha256": "bf0423cc41e514f694d908795e1652f4d64fa0ed3b1f5500b56d10987581ced9"
+          "size_bytes": 34068,
+          "sha256": "2dd0874b0f08aff95897a2f609b40d3613ce41cf4968556dd11dc57be094eac7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_16.webp",
-          "size_bytes": 25698,
-          "sha256": "5bf02d03ff4feb0251d51b9179e0bf4e0156189bdb94a439fef3537f65f2eb09"
+          "size_bytes": 25356,
+          "sha256": "67690bdf71890c262cd5bac25cc8275642987eaa81e2c6f5d4eddd79546d8adf"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_17.webp",
-          "size_bytes": 26106,
-          "sha256": "af32a3dd2e67d1da3475c0453b9a970372dfd0d0349ce7f5a9f4771656b4bd12"
+          "size_bytes": 25172,
+          "sha256": "0b41c98ead864c075dd6bb438d0f5c115ab2786922d0ceb8b8e62bdbabe51719"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_18.webp",
-          "size_bytes": 26896,
-          "sha256": "0160ef9b8c4a075cf47569f63a5c28834b39c2eeb331ad03513d7da92f967706"
+          "size_bytes": 25016,
+          "sha256": "d849d1fbe71b5f9b8acad4b7773c923acec71249e9f215ea3a30abcfc1c1bda5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_19.webp",
-          "size_bytes": 29230,
-          "sha256": "e399aab861d806b4ef8b97d8e3518915ddb5e28def66c5bd637c65a92b3ca236"
+          "size_bytes": 25240,
+          "sha256": "849353177d0bd54072f9b3a2892df6d6a8f0265f5f0809bc6f9def24cd1a86a4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_20.webp",
-          "size_bytes": 29408,
-          "sha256": "5dd3e14e0e3b86b42b4fd2e2b64424bd58fac1259ec4bb08ce35ddf91b47c5dd"
+          "size_bytes": 25342,
+          "sha256": "8058fa29d8277d6121b5ff666f83f6d6cc47d7931968ec5a4ce14480a622c024"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_21.webp",
-          "size_bytes": 28376,
-          "sha256": "94e28bb287b11d515e4e0daad11cba3f4bb09dab743282bb11b5b6f3262bbba2"
+          "size_bytes": 25972,
+          "sha256": "7d381879bc51aadaf0334a044238621a07ee3c4d2cdf5b3b51de91b1ab201b44"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_22.webp",
-          "size_bytes": 27852,
-          "sha256": "5ec30d1503220f09b48b1c2ae416482afa2618f0aba9b53138152f3ff68db274"
+          "size_bytes": 26778,
+          "sha256": "c69ddbbb8f467c052fe81457607dc2afd572e32c903ba02528f21519ec730946"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_23.webp",
-          "size_bytes": 27298,
-          "sha256": "9e9773e797ac5d03c1bf153dae8d2b7021cbb1f15e388fc241a827defb76cfcc"
+          "size_bytes": 29346,
+          "sha256": "c5bed2604e957328d395e17c5a5698531af28f4849b9d0df1b13dace60d35031"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_24.webp",
-          "size_bytes": 26882,
-          "sha256": "b65b2a76bd15472d34836364311df8674069a06c47574a8ce760e493e112ac0f"
+          "size_bytes": 33230,
+          "sha256": "47581a8a27cceed64fe063db90ff352a7b9fd27e56815aa082f41f059f129863"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_25.webp",
-          "size_bytes": 26892,
-          "sha256": "eac0016aec4e8af9b5ad459767b4286eb0dc795ac63a7771e64e7e722a8cfede"
+          "size_bytes": 29742,
+          "sha256": "f33dceba9c8f6fa675591907f2d4c903fc1fa1a99aabb2044506b5416ba36f59"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_26.webp",
-          "size_bytes": 26958,
-          "sha256": "629aea73783553a7e35ed45adb0305cc0c0feec98819467ac45b1f7261e1c468"
+          "size_bytes": 27098,
+          "sha256": "392b05a0c9a8e063c5aa0a79d74bc6571cdcd80b2d900cd75a110042fe3156a9"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_27.webp",
-          "size_bytes": 26710,
-          "sha256": "03573df94f9866bd0d3c2659fd7724707e932d2b72cdbc788c3f06690e29fd57"
+          "size_bytes": 25866,
+          "sha256": "081a7181163661c4c191b66f604eb1ba03954a5ba1ac5105d84b943c0eb39d32"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_28.webp",
-          "size_bytes": 25960,
-          "sha256": "66deb9d2ad76006cf4371dac852d5d6f41889027b22111ecfc9d81fe6eaee31f"
+          "size_bytes": 24856,
+          "sha256": "3a92479665a098e41e2529fc669fda932b91b395d21307a0be9599ab56b897a3"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_29.webp",
-          "size_bytes": 24458,
-          "sha256": "6e3c5da6450db38b75f0c89118d11d0a452b7a1be3070b024dddb7812bc5a036"
+          "size_bytes": 24568,
+          "sha256": "a6f4a6342c075e02efce16f2d41bc8957ab4f848d9d9e6b0c78a41430dcbcc61"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_30.webp",
-          "size_bytes": 24210,
-          "sha256": "6dd498b8dba876ecca4064bff765865291262046bfdf7774aee55edbe9619491"
+          "size_bytes": 24594,
+          "sha256": "03e58a02bcc0e0b822709e11704f751055ac0d577759c232881c8763b371526c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_31.webp",
-          "size_bytes": 24236,
-          "sha256": "f3491d156b33bfce2e965a95208693dbf6f5083186d1b033fd16f647bb1d4d28"
+          "size_bytes": 24628,
+          "sha256": "f4d18ad7e294bada3a38e4db00a439bc01df01f2d23c57a9e23bcb5bcfd7593b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_32.webp",
-          "size_bytes": 24420,
-          "sha256": "b007588ec7a4c0bbca485fa980558547f194ff1456249847384b590a1b779f64"
+          "size_bytes": 25126,
+          "sha256": "c8f603bf33f8431a17d3d4877aafcc596756d5fa7b30ee6c56d054ffe457f62a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_33.webp",
-          "size_bytes": 24618,
-          "sha256": "3c4f641033ae26157407cfd1f0373b1d20a92ad19dc241dea763706a0d392523"
+          "size_bytes": 26004,
+          "sha256": "a12814500da6ccc2f28b18622ed0b7d766dbcfa29f176edeae5d9e92e64d4143"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_34.webp",
-          "size_bytes": 25394,
-          "sha256": "bef034ac248f41dc37faa8e9e0018a77c3b0878f10859a0e816ea95c7d307679"
+          "size_bytes": 28330,
+          "sha256": "0b07618041e25bcc1a47c230ff34db2e68a50bbe41f6d9e405d3df995246964b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_35.webp",
-          "size_bytes": 26162,
-          "sha256": "998beb0e6c07b5e10d341e203e18bf63a38398b65f5aef61a96e9ba734117a8e"
+          "size_bytes": 32394,
+          "sha256": "24e0cde69fedce6f55eba52950649ddd1adc9bdf59848fd8f0a7c083f55482ed"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_36.webp",
-          "size_bytes": 28770,
-          "sha256": "4a94da773a9c2b1adf96580741277c0bfb3c353f3b261c99ee8341c4cfacc60f"
+          "size_bytes": 27998,
+          "sha256": "824457bf8c473f405ee85e0676d4752453c95071010a906d2b1d509ea092c8d6"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_37.webp",
-          "size_bytes": 29336,
-          "sha256": "79a52a3e03a87c67c47ecb3be8e7bd9921c012dd440f86b8c10ac107139292f1"
+          "size_bytes": 26018,
+          "sha256": "0776eaf6ab6a98569407ea19483e318dea42b3fac101d5d7c4142561596c96d5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_38.webp",
-          "size_bytes": 28514,
-          "sha256": "2d4ef1a93f5179a6ba10c8ac44d4e7cf051cd7dea481e3b6883b906e17cdea4f"
+          "size_bytes": 25126,
+          "sha256": "053f368426966f24d582576645098b8c7fbf55692c8dc04733720c3a2e5df5c2"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_39.webp",
-          "size_bytes": 27638,
-          "sha256": "8dc1de9e4e86ddb65e83ec593d0ff28bdc99ed5bd7e9c8457ff4b71c7da0caf4"
+          "size_bytes": 25322,
+          "sha256": "293554f11b890f190562799d8c0d428a299754335edd986f4bfeab962952730a"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_40.webp",
-          "size_bytes": 27402,
-          "sha256": "f6347b29cc91099912641b489623f0e913c5c9fe87045d3bc223f25f63804e33"
+          "size_bytes": 25628,
+          "sha256": "3cd7babd30f05d9a77f42984f6a6a7885774b26bb826841eb4bf7f61b9b88d47"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_41.webp",
-          "size_bytes": 27000,
-          "sha256": "7060fef62c9a30b914a7110e958cde9ca97f897e2922603608a115515a9f3699"
+          "size_bytes": 25890,
+          "sha256": "7071a8747a00e478014ca2e097f1406d56785fc5881e13d135d82eac8add8193"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_42.webp",
-          "size_bytes": 26610,
-          "sha256": "77c92c68d136b8bad8f635ef77e9f4f6197752b3347ffd7b2a1945b1c9fe288d"
+          "size_bytes": 26764,
+          "sha256": "8ff6f960704f6c07882b27f6d22a5933dcfe1fa621bb1cdcb298ab9e1ee9651b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_43.webp",
-          "size_bytes": 26858,
-          "sha256": "c23c40816e197a655fb3e48f963a9f8dbdefff0b21722ec8c328dbe868c1bf9b"
+          "size_bytes": 27296,
+          "sha256": "045dc4fa2dccb32e0ab3ee9e89c6225a4bcf8f4ae0c9503d27a700ec2ba69a12"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_44.webp",
-          "size_bytes": 27222,
-          "sha256": "ef421e7a087fb311b8b6bfa15d6d8a20da0960556bdea302a8109ab7cdfd0683"
+          "size_bytes": 28950,
+          "sha256": "0c827135f02e14f741e28768dec2a93f9c8de198ad02851f6395b279a682d21e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_45.webp",
-          "size_bytes": 27366,
-          "sha256": "2106285d11e3d10e9a32488e53819de9b69af4a130cdeff91203fc58db7a058a"
+          "size_bytes": 33318,
+          "sha256": "d69fc562df8c3c927898203b3104440b5445373b47cf9afe65e983e71598372b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_46.webp",
-          "size_bytes": 27080,
-          "sha256": "60cb769725292a0943d33ec9e8a50901e7a243fb3c8f7796458559e8be8df4ce"
+          "size_bytes": 33866,
+          "sha256": "ad6e203e85d692d17fed93a02acb85eb51f63795e811584f28cbce3d4e4148e7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_47.webp",
-          "size_bytes": 26808,
-          "sha256": "ba2ff8a6173359e17c08e5a213a55833b9a3644ee8b086c34825611d98449247"
+          "size_bytes": 30324,
+          "sha256": "4abafdcdc9a9f22b1564e27cc8dc2da88601cfdee67cf28cca44d54ce80f8504"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_48.webp",
-          "size_bytes": 27080,
-          "sha256": "3762fb8c13cc300bb0484f1b901a991f14c157f4f89c392a10f40ae0b6697e08"
+          "size_bytes": 28744,
+          "sha256": "582f6b17cbeff3a97d023a64634799ee1fe2438eb5001ececd0aaf213784706f"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_49.webp",
-          "size_bytes": 27056,
-          "sha256": "fcc82d5729c8a6cca8a5648d798f7afe749bb1df15ae1889f314c984435234dd"
+          "size_bytes": 27884,
+          "sha256": "9fe194441749b5b9af562857e4271198719906b14657676a37fa49fd5ebdcd09"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_50.webp",
-          "size_bytes": 27242,
-          "sha256": "8ea8d24c4c7e934dae7724621e4f1324dcdcb719acc607b53a68517615ef0b1d"
+          "size_bytes": 27194,
+          "sha256": "8c17c0ef7949d7359f1887d7c525634ac63da859f847267cc6ca934c63f8a3c4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_51.webp",
-          "size_bytes": 27464,
-          "sha256": "e07562a02cbd76baf5ddc56fd409a7fed42bc417feb87d7d0a3ea39b70ed5a4c"
+          "size_bytes": 26956,
+          "sha256": "adcf53ee0ac2a53199b405b89f30ac5b80aa9ee415019eaea80f828e100b13ca"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_52.webp",
-          "size_bytes": 27572,
-          "sha256": "8059eb23d9a25143793e6b06fd20fc60699751d91186cec65b1031648f750c2f"
+          "size_bytes": 27528,
+          "sha256": "c79ab47d80a815cb47d0196bf15dfb06e384f11e12e26c255bcaf7b67c192221"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_53.webp",
-          "size_bytes": 27820,
-          "sha256": "452d5157c987bd832160a774025e66827cf06ca713e20239884670c2a3efd943"
+          "size_bytes": 28108,
+          "sha256": "a8b6e6b3c44fcbdd7a52eb0b9fce9d8954d0eaf6b71113843c28ef746886d816"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_54.webp",
-          "size_bytes": 28128,
-          "sha256": "6e2f0fdd2f700b2631bd1c28eaba0fa5e086c2ec66785f361fef7c3af7b48fa0"
+          "size_bytes": 29340,
+          "sha256": "06d5ab9aa9bad4110081090ba6dc627eafa00d2a48a18dead3eabd473337dc2c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_55.webp",
-          "size_bytes": 28416,
-          "sha256": "0c8af46849151d5d9705971fcc67dc59b4c9e8ded84c457e0b0424e8c921daed"
+          "size_bytes": 30712,
+          "sha256": "edc203889917e750b98e1d03eb181ec3b9ad936908f0651e7d14127e86c42fc0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_56.webp",
-          "size_bytes": 28768,
-          "sha256": "a8cbf9460b5f420d5a4c3bb25c899a96bb40fd9d3982f397d2400477c0c40e02"
+          "size_bytes": 33684,
+          "sha256": "dc0360020347073d3861ac7e8675d8844474de02d920dc5d49046e0cc697e758"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_57.webp",
-          "size_bytes": 28922,
-          "sha256": "4b01554ea2fde72018315949ea36b16123bb4f97da77d5f8d8805646efbdfa08"
+          "size_bytes": 35298,
+          "sha256": "d1037c48ff6a5703af168d3c99eff8c94b98b0a33aafda488a10214d1261177e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_58.webp",
-          "size_bytes": 29444,
-          "sha256": "4dd408b03f8808c5cc5f7ee2622b8148e5f30122ca327573642d6b4b77bf8b1c"
+          "size_bytes": 30274,
+          "sha256": "1826369f5763221845aba87e886291a1a5ed7ad5aa755c11e9619b3373466a4e"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_59.webp",
-          "size_bytes": 30014,
-          "sha256": "b85188ec9f686a1ca85e2507d2fe04d314ef01134d49251881929f06b04aaea8"
+          "size_bytes": 28546,
+          "sha256": "7775bc5731a1ddf5f564f8fa1300e317abf6e154c4eb09afb86038178fcca851"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_60.webp",
-          "size_bytes": 30470,
-          "sha256": "04f3743d37e5ac83aed4a5acea461b254fa3c778ce7fd89736d4da9ed38c16f6"
+          "size_bytes": 27526,
+          "sha256": "a91735f921301ef7a7b1f0ff3a0a656716ed2adc08525c14f0470ce43b956907"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_61.webp",
-          "size_bytes": 30950,
-          "sha256": "e2cf15684c01d4709425b32b76a531bb44561b8a4544900747fcbafc682d1419"
+          "size_bytes": 26906,
+          "sha256": "5fd9a05daee363e0df2593b5d90928ada981d4483516320fbbc1b8f73b138ee5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_62.webp",
-          "size_bytes": 31202,
-          "sha256": "81935ca1a566efd22b9880177dd59f1f72bb7e800322f0fd6a7f0e7525c7296f"
+          "size_bytes": 26998,
+          "sha256": "3cb4004efb9057fd71feaba38b0c300906ae078822262fcb18ac743fdc10e3c0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_63.webp",
-          "size_bytes": 31560,
-          "sha256": "d3ec5146e465984df4df90ae0b06392ee82b1a42ebd306db221aa16fbb094901"
+          "size_bytes": 27184,
+          "sha256": "2b0258e3ef0c8b1555b07e0907485da52438453baff12921fa743fe1db2292e2"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_64.webp",
-          "size_bytes": 31506,
-          "sha256": "e88b55adc54636ca542563cc5e2ec2ef18d27fac19a018a12a2630bdf109da53"
+          "size_bytes": 27598,
+          "sha256": "22ab9c448a2402a83c6f6d1bc24b2aa0e53ad2ef66c904bbd1aced4b30b0171c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_65.webp",
-          "size_bytes": 30770,
-          "sha256": "6311587060427b96f4c6f61dae6022d08f06d2ff05bd09cd4e7f958d05d87f64"
+          "size_bytes": 27526,
+          "sha256": "519f123ee3043c9a4040979ad55b1fbe7a102a60600d0a2274534fe4f111e566"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_66.webp",
-          "size_bytes": 30376,
-          "sha256": "5193ea6376dc81ade600a8faa2c54ff74e0bc1805feaab780b282372039071fc"
+          "size_bytes": 27942,
+          "sha256": "722db24dc16b0ea833ecd4af7cc4df5c897b7fc40a840796675e076f6e7668e7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_67.webp",
-          "size_bytes": 29946,
-          "sha256": "e761017440e22f942fcc6bd65d698b52a943f8c8c89cbad1a750546da6cbc6c0"
+          "size_bytes": 28200,
+          "sha256": "cb49bca954e41c425323a079315ba700d734dc470aa7b029dee01cda2ec6762b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_68.webp",
-          "size_bytes": 29952,
-          "sha256": "05d29186bc62239a31adf6e463f304966166402829540372a7537c906db60f9c"
+          "size_bytes": 28948,
+          "sha256": "9c0c507c92184e9ecf6ef2bc1198faee64a725414fa21a4062d15c3f74994d79"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_69.webp",
-          "size_bytes": 29812,
-          "sha256": "837a0f5ad4fc9c013b643b637e02d8bd7134abcd6db103fbf8e5a8223bba6fa2"
+          "size_bytes": 29814,
+          "sha256": "a5abf7350131bfb28d7b5e66931eb0742866c3078efc550c8b960128d55cea06"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_70.webp",
-          "size_bytes": 29870,
-          "sha256": "db2e16a5d43f7ce6294f7f09be1d9279257fca957a87c148cbcc6160f96b2076"
+          "size_bytes": 30766,
+          "sha256": "5af63f99919175a3fb41e26b8886d97aeaaa3a243f284c2245fd2f041543aa04"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_71.webp",
-          "size_bytes": 29708,
-          "sha256": "739b73ac9f05383431110cdce18e7399388f405a0088311e007a318e39df9415"
+          "size_bytes": 31982,
+          "sha256": "08cf3b0ea37c7b3ca59e7a2b2f8f924bf397d9764dd68a6b4054e8a545bfc580"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_72.webp",
-          "size_bytes": 29536,
-          "sha256": "b9bae905080fb504f504828e44266a10f6353ddd2d6cbe1be80f92ad5b378457"
+          "size_bytes": 33070,
+          "sha256": "edcc9cf1e15a750c9d2eaa155777a8ae87e85d0a37ce67ff8c9c90f8d7d4f469"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_73.webp",
-          "size_bytes": 29488,
-          "sha256": "1264348aa8ad2e513537b52c04a085fc2a0c14b00b0dff767f230c96eb0f0826"
+          "size_bytes": 34822,
+          "sha256": "cd6c7c69f8cc3db616b63c029e0051281438c981f108be544ec86f4a0b8080d9"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_74.webp",
-          "size_bytes": 29516,
-          "sha256": "0f77a7be5addfd5d581715fc93fdf683afaefcb86476fc74792e66d3ae7e3129"
+          "size_bytes": 37204,
+          "sha256": "79763d6ef624379dd74bc233fa052f6cb3cc98f5f91f444335230375c87bad90"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_75.webp",
-          "size_bytes": 29668,
-          "sha256": "2a4afa66454c2a4d1c520afb77951517fdf6d23474eed9992f0d215595fa4885"
+          "size_bytes": 37910,
+          "sha256": "09e03f7f2e9a0451c9e841b0426c36f13cc32089187c224f82ee2ea724bd12a6"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_76.webp",
-          "size_bytes": 29602,
-          "sha256": "1529db1259cd1fc143e6e7991a596a7ec0f3e490ddb07af79f92d683dace952f"
+          "size_bytes": 39906,
+          "sha256": "46928c996904f5685f0a88e2034233225f6d98ed2b3af1cb8eaeb7e13f5633d9"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_77.webp",
-          "size_bytes": 29598,
-          "sha256": "df0e360c541016cb744597bb227ac9597cbaaf6e68c63751f7a28b2992c25069"
+          "size_bytes": 40334,
+          "sha256": "4eaaf5be4c68e050588b2b9c2533a70a3e45ff760c55b40792b280b6cd8a02df"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_78.webp",
-          "size_bytes": 29742,
-          "sha256": "83de629c58c635d373234f1bfb83f7788c02c4b5d740047a9cfce9db5052a31c"
+          "size_bytes": 41218,
+          "sha256": "ea3fe5a69ce61134ff2d8f93b793974ce53ba185a2732117f01415ab8ac110a4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_79.webp",
-          "size_bytes": 29930,
-          "sha256": "c50b354cef497c9f8821fbc28a817204be4fbe3e8d790ff1a73ecc936fba13b3"
+          "size_bytes": 41218,
+          "sha256": "ea3fe5a69ce61134ff2d8f93b793974ce53ba185a2732117f01415ab8ac110a4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_80.webp",
-          "size_bytes": 29834,
-          "sha256": "a3edd38c5e54f849f880c89a0cd1ef0f77c0b9f771af8748470603126caed862"
+          "size_bytes": 41218,
+          "sha256": "ea3fe5a69ce61134ff2d8f93b793974ce53ba185a2732117f01415ab8ac110a4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_81.webp",
-          "size_bytes": 29930,
-          "sha256": "c50b354cef497c9f8821fbc28a817204be4fbe3e8d790ff1a73ecc936fba13b3"
+          "size_bytes": 41218,
+          "sha256": "ea3fe5a69ce61134ff2d8f93b793974ce53ba185a2732117f01415ab8ac110a4"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_82.webp",
-          "size_bytes": 29742,
-          "sha256": "83de629c58c635d373234f1bfb83f7788c02c4b5d740047a9cfce9db5052a31c"
+          "size_bytes": 40334,
+          "sha256": "4eaaf5be4c68e050588b2b9c2533a70a3e45ff760c55b40792b280b6cd8a02df"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_83.webp",
-          "size_bytes": 29598,
-          "sha256": "df0e360c541016cb744597bb227ac9597cbaaf6e68c63751f7a28b2992c25069"
+          "size_bytes": 39906,
+          "sha256": "46928c996904f5685f0a88e2034233225f6d98ed2b3af1cb8eaeb7e13f5633d9"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_84.webp",
-          "size_bytes": 29602,
-          "sha256": "1529db1259cd1fc143e6e7991a596a7ec0f3e490ddb07af79f92d683dace952f"
+          "size_bytes": 37910,
+          "sha256": "09e03f7f2e9a0451c9e841b0426c36f13cc32089187c224f82ee2ea724bd12a6"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_85.webp",
-          "size_bytes": 29668,
-          "sha256": "2a4afa66454c2a4d1c520afb77951517fdf6d23474eed9992f0d215595fa4885"
+          "size_bytes": 37204,
+          "sha256": "79763d6ef624379dd74bc233fa052f6cb3cc98f5f91f444335230375c87bad90"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_86.webp",
-          "size_bytes": 29516,
-          "sha256": "0f77a7be5addfd5d581715fc93fdf683afaefcb86476fc74792e66d3ae7e3129"
+          "size_bytes": 34822,
+          "sha256": "cd6c7c69f8cc3db616b63c029e0051281438c981f108be544ec86f4a0b8080d9"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_87.webp",
-          "size_bytes": 29488,
-          "sha256": "1264348aa8ad2e513537b52c04a085fc2a0c14b00b0dff767f230c96eb0f0826"
+          "size_bytes": 33070,
+          "sha256": "edcc9cf1e15a750c9d2eaa155777a8ae87e85d0a37ce67ff8c9c90f8d7d4f469"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_88.webp",
-          "size_bytes": 29536,
-          "sha256": "b9bae905080fb504f504828e44266a10f6353ddd2d6cbe1be80f92ad5b378457"
+          "size_bytes": 31982,
+          "sha256": "08cf3b0ea37c7b3ca59e7a2b2f8f924bf397d9764dd68a6b4054e8a545bfc580"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_89.webp",
-          "size_bytes": 29708,
-          "sha256": "739b73ac9f05383431110cdce18e7399388f405a0088311e007a318e39df9415"
+          "size_bytes": 30766,
+          "sha256": "5af63f99919175a3fb41e26b8886d97aeaaa3a243f284c2245fd2f041543aa04"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_90.webp",
-          "size_bytes": 29870,
-          "sha256": "db2e16a5d43f7ce6294f7f09be1d9279257fca957a87c148cbcc6160f96b2076"
+          "size_bytes": 29814,
+          "sha256": "a5abf7350131bfb28d7b5e66931eb0742866c3078efc550c8b960128d55cea06"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_91.webp",
-          "size_bytes": 29812,
-          "sha256": "837a0f5ad4fc9c013b643b637e02d8bd7134abcd6db103fbf8e5a8223bba6fa2"
+          "size_bytes": 28948,
+          "sha256": "9c0c507c92184e9ecf6ef2bc1198faee64a725414fa21a4062d15c3f74994d79"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_92.webp",
-          "size_bytes": 29952,
-          "sha256": "05d29186bc62239a31adf6e463f304966166402829540372a7537c906db60f9c"
+          "size_bytes": 28200,
+          "sha256": "cb49bca954e41c425323a079315ba700d734dc470aa7b029dee01cda2ec6762b"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_93.webp",
-          "size_bytes": 29946,
-          "sha256": "e761017440e22f942fcc6bd65d698b52a943f8c8c89cbad1a750546da6cbc6c0"
+          "size_bytes": 27942,
+          "sha256": "722db24dc16b0ea833ecd4af7cc4df5c897b7fc40a840796675e076f6e7668e7"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_94.webp",
-          "size_bytes": 30376,
-          "sha256": "5193ea6376dc81ade600a8faa2c54ff74e0bc1805feaab780b282372039071fc"
+          "size_bytes": 27526,
+          "sha256": "519f123ee3043c9a4040979ad55b1fbe7a102a60600d0a2274534fe4f111e566"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_95.webp",
-          "size_bytes": 30770,
-          "sha256": "6311587060427b96f4c6f61dae6022d08f06d2ff05bd09cd4e7f958d05d87f64"
+          "size_bytes": 27598,
+          "sha256": "22ab9c448a2402a83c6f6d1bc24b2aa0e53ad2ef66c904bbd1aced4b30b0171c"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_96.webp",
-          "size_bytes": 31506,
-          "sha256": "e88b55adc54636ca542563cc5e2ec2ef18d27fac19a018a12a2630bdf109da53"
+          "size_bytes": 27184,
+          "sha256": "2b0258e3ef0c8b1555b07e0907485da52438453baff12921fa743fe1db2292e2"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_97.webp",
-          "size_bytes": 31560,
-          "sha256": "d3ec5146e465984df4df90ae0b06392ee82b1a42ebd306db221aa16fbb094901"
+          "size_bytes": 26998,
+          "sha256": "3cb4004efb9057fd71feaba38b0c300906ae078822262fcb18ac743fdc10e3c0"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_98.webp",
-          "size_bytes": 31202,
-          "sha256": "81935ca1a566efd22b9880177dd59f1f72bb7e800322f0fd6a7f0e7525c7296f"
+          "size_bytes": 26906,
+          "sha256": "5fd9a05daee363e0df2593b5d90928ada981d4483516320fbbc1b8f73b138ee5"
         },
         {
           "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_99.webp",
-          "size_bytes": 30950,
-          "sha256": "e2cf15684c01d4709425b32b76a531bb44561b8a4544900747fcbafc682d1419"
+          "size_bytes": 27526,
+          "sha256": "a91735f921301ef7a7b1f0ff3a0a656716ed2adc08525c14f0470ce43b956907"
         },
         {
           "path": "assets/heroes_skins_transparent/skin_ba_trieu_nua_son.jpg",
-          "size_bytes": 185578,
-          "sha256": "4864c5953eb3c93e9df697b9fa342856f985a9c124782c2f0e2d1abc370a9035"
+          "size_bytes": 132122,
+          "sha256": "1ab5178dd9f589fb47b25c8ad9c8cd4deb60a0f57d199a83c978ef0539b4c548"
         },
         {
           "path": "assets/heroes_skins_transparent/skin_bach_tuong_than_khi.png",
@@ -2281,8 +2281,8 @@
         },
         {
           "path": "assets/heroes_skins_transparent/skin_thi_sach_me_linh.jpg",
-          "size_bytes": 177363,
-          "sha256": "b08bd57265a33b7d577cc8c962b279cb1c443ac3e83db9eaaca73b70729349a6"
+          "size_bytes": 141502,
+          "sha256": "23451d58b1c4cefce4c2a2c0dce082f769495d7c7e81586c198ec7ee73b0bf80"
         }
       ]
     }
