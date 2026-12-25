@@ -1,0 +1,2290 @@
+{
+  "manifest_version": 2,
+  "generated_at": "2026-12-26T01:30:00+07:00",
+  "min_client_version": "1.0.1",
+  "base_url": "https://raw.githubusercontent.com/vdthanh224-dev/daivietchien-resources/resources-v2/",
+  "heavy_file_threshold_bytes": 150000,
+  "heavy_rule_vi": "File skin tinh >= 150000 byte va moi khung hinh skin dong (anim_*) vao mot goi chung skin-nang; con lai vao trang-phuc-thuong.",
+  "core_pack": {
+    "id": "loi",
+    "display_name": "Gói lõi",
+    "description_vi": "Đã có sẵn trong bản cài: đăng nhập, sảnh, trận đấu và tướng mặc định.",
+    "version": 1,
+    "bundled": true
+  },
+  "packs": [
+    {
+      "id": "trang-phuc-thuong",
+      "display_name": "Trang phục thường",
+      "description_vi": "Hình ảnh trang phục thường của các danh tướng. Tải một lần, dùng ngay không cần khởi động lại.",
+      "version": 1,
+      "file": "trang-phuc-thuong-v1.zip",
+      "size_bytes": 10971678,
+      "installed_size_bytes": 10964695,
+      "sha256": "d07c78dd89ae251ff6d1af6cb3f7e97839936a4e874e316a5d02eaac13f57d38",
+      "min_client_version": "1.0.1",
+      "required": false,
+      "files": [
+        {
+          "path": "assets/heroes_skins_transparent/season_kim_diem.png",
+          "size_bytes": 69307,
+          "sha256": "ed66b44ff049679705d0d1a44c440c003417954feb9afc6f5073a2cfd781f04a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ba_trieu.png",
+          "size_bytes": 110680,
+          "sha256": "2564fe711b72cc5c555c7468d21f1e3bfed0a5b3ed2d325bc1e5f1ff99cd17fb"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_bat_nan.png",
+          "size_bytes": 107946,
+          "sha256": "f4ad324fbd2f391dde9ff0ac0bd4bb22ca78ec41fcfaa3060858da9c5a70e593"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_bui_bi.png",
+          "size_bytes": 104067,
+          "sha256": "80bd0ced95e347d75a528bade3f0c81325bf0ca6af201b49ac9cb7cfc2716ebf"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_cao_lo.png",
+          "size_bytes": 111461,
+          "sha256": "8c34016f7aa9218f223ca7cccb394d4e41ab0def00ae8607e1ae9ba39a588266"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_chu_van_an.png",
+          "size_bytes": 104862,
+          "sha256": "8dda1b2402d16d04a91d66c6956cf5de738e50ee4f65baf22eeef6378ee52b33"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_da_tuong.png",
+          "size_bytes": 109269,
+          "sha256": "7774a74c88f240efeb8b04916bbe5ee025085ba3fc0b8c9427f743d06ed7448a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dang_dung.png",
+          "size_bytes": 115576,
+          "sha256": "47bbcafa1a3eff77221daa4b16e8f63e092668fded874437421bf5e4c73dcb3e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dang_tat.png",
+          "size_bytes": 109309,
+          "sha256": "38f93d0e154862c32fe31393f751b7590bf60980b1d0b0de8c41978e5bdb45fa"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dao_cam_moc.png",
+          "size_bytes": 102511,
+          "sha256": "38c66a563b3db30a6867fba4ccd44c7cd3a0cc2badbde2db4ee67c448cb79666"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dao_han.png",
+          "size_bytes": 110651,
+          "sha256": "67f42d2d6764e2edc8db4e67682ca6bd2b4190d538c0c690e65768863364236b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dinh_bo_linh.png",
+          "size_bytes": 113970,
+          "sha256": "d52ef896b9396eef931edeb39933621e126efa93f851419f086896729811b54e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dinh_dien.png",
+          "size_bytes": 109634,
+          "sha256": "0b77af324ebb765ba1e55064405436ac68509dade77981a403014fda3caa1151"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dinh_lien.png",
+          "size_bytes": 110233,
+          "sha256": "3a700259b6d04247bb9b3d560b8715c607936c7064430819ace1db4480a53592"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_dinh_liet.png",
+          "size_bytes": 100367,
+          "sha256": "231aaf8e31d716dead0af3ac25b0d6a19a94ea768dc132b946011abf8b4ff5e9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_do_canh_thac.png",
+          "size_bytes": 110426,
+          "sha256": "910e91ece2a00d1f673e0de3fc07ac4d9411aadad100602992ad903860909205"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_do_khac_chung.png",
+          "size_bytes": 99365,
+          "sha256": "ba6c268e07bde261fd8afec06b634ee9d291303dcc2f89c7a219f9d89955fcbf"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_do_tu_binh.png",
+          "size_bytes": 111167,
+          "sha256": "730701271fd9d6d943737a3750d140b6848609f421babb3ad409c334789682e1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_doan_nhu_hai.png",
+          "size_bytes": 108214,
+          "sha256": "7e3974c7171cf89575be1665f68811fbbf332228d913644aa6e5a1c80eacb650"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_duong_dinh_nghe.png",
+          "size_bytes": 113145,
+          "sha256": "e1094331e726f594620dd34f1f12e941a9c4a3f0e47b2e3502d14beab2edb87b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_duong_tam_kha.png",
+          "size_bytes": 100134,
+          "sha256": "79e35dc8e760403079a85f20c4bd1406ef01f3581fa356bfb684fb596936c6aa"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_duong_van_nga.png",
+          "size_bytes": 103815,
+          "sha256": "6896db74ba5576c060268d998d42cb5431bff04459a8c10e023459a4ebaf817e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ha_chuong.png",
+          "size_bytes": 116431,
+          "sha256": "b4fd739dc385fd1b7bb2a4b7752d3c767a341660a1b355a00d9010378c3cc454"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ha_dac.png",
+          "size_bytes": 122231,
+          "sha256": "fb00909f7a0c8c96981be345f992897544139be9c95dc00cb926b524e8380ec0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ho_han_thuong.png",
+          "size_bytes": 111463,
+          "sha256": "afb1770932ed1b0d7543eca98705ff36eb965a9b31a4938bb5fdda4c643991b4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ho_nguyen_trung.png",
+          "size_bytes": 97750,
+          "sha256": "bbfb099bdc9787c0ad904026fe616183fe0f8f6dac3cd9395301c0c670abd296"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ho_quy_ly.png",
+          "size_bytes": 106835,
+          "sha256": "9f9873f41ebfca0f42806f417cddba13186ccc27d705d5bdfd8e0798760ce4c2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_khuc_hao.png",
+          "size_bytes": 106951,
+          "sha256": "ca787b49ab521255cc84e725894383fc2183f547c5d5ca6e45bd4858404b2563"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_khuc_thua_du.png",
+          "size_bytes": 114480,
+          "sha256": "b3745397a22ee09b09d0687e34ff3d55818ca971680d281ec4465da6715e2e01"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_kieu_cong_tien.png",
+          "size_bytes": 101539,
+          "sha256": "ae0f085dad3bcdfe084f5126f48aef3e9c9257f3c5fc1bc509332383aa067b72"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_kieu_thuan.png",
+          "size_bytes": 112346,
+          "sha256": "7652be9d856d823ae83c5bb0f99e7ef91867c990116e426ed545bdc574f200e3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_la_duong.png",
+          "size_bytes": 111091,
+          "sha256": "120afd303e4833623f1c67933e6d7e4f8d9b5171736beaa00c0a0b07bf98f403"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_chan.png",
+          "size_bytes": 119773,
+          "sha256": "3b246bf84311b48e680d4ea9b254a474d1774d712a3d048f3744aa2e49f4bf88"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_hoan.png",
+          "size_bytes": 115352,
+          "sha256": "95eeef1c2b070e415bfa2fef88042e37de6e5699d8766a79424d4de0773c396d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_khoi.png",
+          "size_bytes": 101996,
+          "sha256": "2e69145be706e2a146dc7a864d03a45e920e9495d1d380cd7b106f6ba7ba28b5"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_lai.png",
+          "size_bytes": 105660,
+          "sha256": "97628ea8332635689aa0b367400fa44fd4f60cb2d957634b956c2fce9e5f8b0a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_loi.png",
+          "size_bytes": 109947,
+          "sha256": "0c22576c61cb196a815a6df3812d612a0c1c08cb89e5eefa68786adfef144df0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_long_dinh.png",
+          "size_bytes": 100685,
+          "sha256": "ba687a52bc50fc48b4b5611c1f4f0c3ce78b8bf9258a010c2469d68cdecbd2c4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_ngan.png",
+          "size_bytes": 94026,
+          "sha256": "347676082897a467e210cddf32358c5fc5f770f71ad10b9dc46d367ec865c240"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_le_sat.png",
+          "size_bytes": 107241,
+          "sha256": "813c4d08ddd59476d34d18e7187bcd1a0aa05cdc1b8dc7a27bd0473fbe7da241"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_luu_nhan_chu.png",
+          "size_bytes": 107504,
+          "sha256": "68f536d9ab9093c3cf6b3609f16c4d8af3b193a3a57eed0cc9f2e27c1cad327b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ly_bi.png",
+          "size_bytes": 111402,
+          "sha256": "b6838930210b12b045032f3ffa23c741a3ec87c32bd81a503ec3b85b583e2f7e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ly_cong_uan.png",
+          "size_bytes": 103189,
+          "sha256": "f9c1c699e881bda13a317d799f23245c067ecfbc8963119d26a7817762a4659c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ly_dao_thanh.png",
+          "size_bytes": 99704,
+          "sha256": "56073a71203e740a5db68d609a589c760f584c0f7edda0a6a03c03f9ebde83ea"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ly_nhat_ton.png",
+          "size_bytes": 120252,
+          "sha256": "8656a46b5e6b193854d39e554c731d4a49dcebfe877b1e93319e710141d3414f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ly_phat_ma.png",
+          "size_bytes": 110519,
+          "sha256": "48cee224a947b0ed507045577aa9058bcdd883e4e5a6dff5c591ef7813f52619"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ly_thuong_kiet.png",
+          "size_bytes": 106355,
+          "sha256": "697443d04ff6b3bd51f021a54dab211aef0db534b8e2702897db18241c324fb5"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_mac_dinh_chi.png",
+          "size_bytes": 109829,
+          "sha256": "7b63ce7805dcd00f8644978df6bffd84dfe402a4a21a0781f194e77e33799eb7"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_mai_thuc_loan.png",
+          "size_bytes": 112485,
+          "sha256": "5a957ed50258485b72601ef155c6213ea1385e7d609967f8ae14e4566c4c25f6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nang_noi.png",
+          "size_bytes": 122209,
+          "sha256": "13399a47b0e7fb30bfc81a49e96ab4ffe1d22fc142328cfce7a4f4a24ee8765d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ngo_quyen.png",
+          "size_bytes": 118066,
+          "sha256": "af68b4e8a39ac80dd2708ad79fe8a0b96820b75fcf5fd055e9841e07847db211"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ngo_xuong_ngap.png",
+          "size_bytes": 111029,
+          "sha256": "47f01f1067e7a23b004a9f7d1fb1d9b69d619fad4b3110861da4696b7a61bb42"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ngo_xuong_van.png",
+          "size_bytes": 110292,
+          "sha256": "dd72ffa5d2efd9226bf0029aee90e6c9f1633bd6369844b0d6620508998808ad"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_bac.png",
+          "size_bytes": 110091,
+          "sha256": "3f48bf7026fb4c305f5601ac009a06d34c1358e0e01513b2362ab297f6a23a8e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_bieu.png",
+          "size_bytes": 95235,
+          "sha256": "d924f903911760e627e3e52ef4e4334c959354368dc4d204a6fa653a1692129b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_canh_chan.png",
+          "size_bytes": 115676,
+          "sha256": "c99d0b4da225c07f18f4e442770cc1cd63302dcae77e4b20c4babf4b105499e0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_canh_di.png",
+          "size_bytes": 107839,
+          "sha256": "774a43e3f4492c9344563d9f212cf5ebde51e223b4295b105e69f8b555885a0c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_chich.png",
+          "size_bytes": 108202,
+          "sha256": "2f3358402683427d25bb89c5f1c919fdafde26dabc399aab18550509bd9e010f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_khoai.png",
+          "size_bytes": 115213,
+          "sha256": "e538799dce01b34ba455a9e9f096048110b4d0e1da69d66696fd5fd263c269e3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_nhu_lam.png",
+          "size_bytes": 108984,
+          "sha256": "f4453d02d5ce01257080fd7bfd03f0dd5404476e80f82b404ac0b63a65429190"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_sieu.png",
+          "size_bytes": 109579,
+          "sha256": "205393415a858ebc08183239ed373f4336ca7f7253121ac1b476f0ba73c37b1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_su_te.png",
+          "size_bytes": 109583,
+          "sha256": "818a236ea3194f83196025871442e59901045800a59de9248a492110f3e1a2ba"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_trai.png",
+          "size_bytes": 103831,
+          "sha256": "9595c378aaf79b5707b1d2845db833deb830910971b1988c2222e42414099b12"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_nguyen_xi.png",
+          "size_bytes": 117971,
+          "sha256": "cdfc9180a58bd98119acae643b038c710c644468fe89683107bb168e702eed63"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_pham_hap.png",
+          "size_bytes": 107144,
+          "sha256": "be691fc2283af8aeeefa3f230665f13050fe37bd8c295aa36afaaea2a779bc1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_pham_ngu_lao.png",
+          "size_bytes": 109165,
+          "sha256": "5000e58772bdf545a947d760c6f5b68bd765670f9bcac6f52e48979818523b86"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_pham_tu.png",
+          "size_bytes": 109609,
+          "sha256": "7b7df33da86a012b607a436a28461358ee12a98b2d463b951f6a12e037ac7cb3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_pham_van_xao.png",
+          "size_bytes": 102366,
+          "sha256": "542d3477d9955de898cd0888aaf75b6b293e697b0970f451c6488034f90f5ae6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_phung_hai.png",
+          "size_bytes": 110798,
+          "sha256": "67ff89af0e169e415ae652ff29a64dc68f97eef5a3f91fd7e1949ac32f2e0fde"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_phung_hung.png",
+          "size_bytes": 123056,
+          "sha256": "458ef270d4385267c1f68ce8a81a433eeac813ed8efff33ed3f32af24d50ebb7"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_than_canh_phuc.png",
+          "size_bytes": 115353,
+          "sha256": "6e9ad59625f4fe3a88126ddef6853863948b11f614ba58d0c5f0addb72991f8c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_thanh_thien.png",
+          "size_bytes": 109696,
+          "sha256": "30ececbbc25ddb246e5ecfc2af9d5c26d84be952bc37568d163828a5edb8e07f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_thi_sach.png",
+          "size_bytes": 112046,
+          "sha256": "52e8c186f3711dd1853a97ac9b236f7cc0120758f02d66a807fa3e26820725b6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tinh_thieu.png",
+          "size_bytes": 102174,
+          "sha256": "9521f8e2bbd2d25c1129d6c71882fb94c5f696d76a2530a2a2e242b0de320e0f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_to_hien_thanh.png",
+          "size_bytes": 96973,
+          "sha256": "71798a3cf0894698fd631979ab4820d71784e947970c3a2b05a450f698d338ea"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tong_dan.png",
+          "size_bytes": 115883,
+          "sha256": "335e1cfd0adb61405761697cb3981c71e2a0edf60edb6cb113ce9a7586d9db37"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_binh_trong.png",
+          "size_bytes": 112020,
+          "sha256": "53edb9ca08aa0051b76bd28d833a6d1b2d7c5019379d92d2d6994e2468305b1c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_canh.png",
+          "size_bytes": 112937,
+          "sha256": "28f85a6a7fb0f41c8d11961878aff3b9184462cec0be6a2bd212afa13a04ae98"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_due_tong.png",
+          "size_bytes": 105635,
+          "sha256": "3a8165cf6c4b9ef899b72b2b24b7c7b325323b40d8e1f1edb92752489f467331"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_hoang.png",
+          "size_bytes": 105737,
+          "sha256": "fda988ed17e6462dd3d1fd3d9582f43330eb35d05eadf2073a29f90df50af6f9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_kham.png",
+          "size_bytes": 108524,
+          "sha256": "a9661a23c1f60313b13b11f315bfce30c1c58d963b9f6eef1bd60e80690cbd08"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_khanh_du.png",
+          "size_bytes": 106637,
+          "sha256": "153194421757ab9676cee7fd6ba1016dde9656d22ec36eeb0601fef7f1a4d12b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_khat_chan.png",
+          "size_bytes": 107363,
+          "sha256": "32b0c5da0f0f584f044a6b768ff3f4391ee81e98d7d37bb213f335d4a2cfa4f6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_lieu.png",
+          "size_bytes": 115713,
+          "sha256": "69a4e561581ae6480a1c3b28cb1163a6665e7b0de7cc4cc9c0b6cb7f7dc6183e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_nghe_tong.png",
+          "size_bytes": 107239,
+          "sha256": "b72c5bda39aa9fcee79afdd837540d015fc2384701462804290ca22baeba3bd5"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_ngoi.png",
+          "size_bytes": 109130,
+          "sha256": "269c9ff6ae84c1864bca057e11d1f786878b543b618f96acf4dda764d2677ea1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_nguyen_han.png",
+          "size_bytes": 114334,
+          "sha256": "0cb1996494eeca07e86f79fb87b78dec17a145725bac99b9db4076b6fa762433"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_nhat_duat.png",
+          "size_bytes": 113212,
+          "sha256": "67b1e4c0400261dccfea8109817f4f61dbe39744c646e1bd41283fed9bf4d2b1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_quang_khai.png",
+          "size_bytes": 115337,
+          "sha256": "83ef8ae7823fa8ed4f1de3c30b4f5343b3f71b902d018da7915b1152b6ecc34a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_quoc_toan.png",
+          "size_bytes": 118127,
+          "sha256": "877347ccb5268195eee2792921f09c6b65d1a0a7bedb16e82db93aed2019e147"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_quoc_tuan.png",
+          "size_bytes": 116360,
+          "sha256": "6b3ce22b45424c125569e9daa7d094d5c1bfc38789580feae2aa19c14fd5dbac"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_quy_khoang.png",
+          "size_bytes": 103916,
+          "sha256": "4ec3c3096363c9a30a36c28891a8b521b1941686582f8b2566068479ae58f911"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_thi_kien.png",
+          "size_bytes": 92385,
+          "sha256": "dac5cb57895bcf11ef1b3e8e77feee5741f4165c1e66fffe3b3d335d64f66f98"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_tran_thu_do.png",
+          "size_bytes": 103189,
+          "sha256": "ef653f92c4306b0643b22bdfe61d4b44cb6c5eba1993825158d9c3632844704c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_trieu_quang_phuc.png",
+          "size_bytes": 106895,
+          "sha256": "c5ed71c49333ebe96b1468cc97b79b0c8767fc820a4720d227dc07f28a239579"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_trieu_quoc_dat.png",
+          "size_bytes": 105513,
+          "sha256": "0b08bfadfd0488025fe8ee30b7fe5f247424cf3e6b5936e5b101e75f3f2429a3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_trieu_tuc.png",
+          "size_bytes": 107454,
+          "sha256": "9c0ded7742623f582a35ff9a6a43f8c713a5471dca1b8aa566e417836b1fba5a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_trinh_kha.png",
+          "size_bytes": 93341,
+          "sha256": "beb0a5bd1af4531c84d6e1a3695404b87ada09be552c16ee70486d04559eda16"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_truong_han_sieu.png",
+          "size_bytes": 113344,
+          "sha256": "d599ac8340f9884225c1f2fe05048a0d28520f290277dbaeb0892b1688c664ef"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_y_lan.png",
+          "size_bytes": 117904,
+          "sha256": "58403bda5eca046002bfa9d22763295256ec8712b6a98511d025886bab38d2f5"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_yet_kieu.png",
+          "size_bytes": 101241,
+          "sha256": "cd5d753ef1809a3ab713f100ba3a4bfe324fa2c8e3f503693c5fb52ed19e8f61"
+        }
+      ]
+    },
+    {
+      "id": "skin-nang",
+      "display_name": "Hình ảnh skin nặng",
+      "description_vi": "Một gói chung chứa các file skin nặng: khung hình skin động và file skin dung lượng lớn. Tải một lần cho mọi skin nặng.",
+      "version": 2,
+      "file": "skin-nang-v2.zip",
+      "size_bytes": 14563025,
+      "installed_size_bytes": 14474365,
+      "sha256": "62afa603d413caf936c81df0bdb4c8aa310eb73742aec41561f7198f5a563026",
+      "min_client_version": "1.0.1",
+      "required": false,
+      "files": [
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_00.webp",
+          "size_bytes": 39838,
+          "sha256": "8d6df93b37e87be52b55889c0565f5e9af9d92284f0b5df4186b758b6d6d3dff"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_01.webp",
+          "size_bytes": 39284,
+          "sha256": "994a13d67fc58db25ab12b67c52cdeec13911896e0282534fd5676fd625d950b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_02.webp",
+          "size_bytes": 38950,
+          "sha256": "3186485f0f2062184a906f5fff7af71735dba54296b95e5535d5c4b2e76093c9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_03.webp",
+          "size_bytes": 38468,
+          "sha256": "784ae19596df50ad01a4624185a6a8834eb6e3b1775db720253354b657e1ec62"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_04.webp",
+          "size_bytes": 38374,
+          "sha256": "66f977fa694ca7ceb4440d1861d9b890594c130e3a5871778ebd837db42375b0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_05.webp",
+          "size_bytes": 38254,
+          "sha256": "c6eb54517d70a800b915e2f129803beaa0a6fa578d42de71dad3f2df70ebd532"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_06.webp",
+          "size_bytes": 38036,
+          "sha256": "de994f595cc955498837383e41d09af1437708a14a69d1b9bb6e6fa74fd9ef31"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_07.webp",
+          "size_bytes": 37986,
+          "sha256": "33af43268df28dbe700683a72b70780267788bc304c6c623611b358d3b426a3b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_08.webp",
+          "size_bytes": 37628,
+          "sha256": "c55484efd9b189b0725e312b8455c087fabfa20f0d1e7bd68e4e22ca347909ae"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_09.webp",
+          "size_bytes": 37486,
+          "sha256": "9dae39eb03a3832add948650ac163618abe390193a6ba404aaf60b2b59951be1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_10.webp",
+          "size_bytes": 37630,
+          "sha256": "ea860796d38e3157ab2d24ce27b34ef8da530b0e0c1f7f17e113c505a595a495"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_100.webp",
+          "size_bytes": 34266,
+          "sha256": "34b0956db213e907c673220b6ee8cb26d4db7363f28823fd360f9764b151628c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_101.webp",
+          "size_bytes": 34172,
+          "sha256": "0f06f5231e567646cd79864accee785193ba208fe033018262d166876fa7745a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_102.webp",
+          "size_bytes": 34144,
+          "sha256": "36de74698b895637bdffe960c8f7babfa697e3bfd850c37d08a907aa94326404"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_103.webp",
+          "size_bytes": 33840,
+          "sha256": "978637069b841567390012d9c8f63b6baad9f6c262a39bda0413f33057307cc6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_104.webp",
+          "size_bytes": 33774,
+          "sha256": "0dde16b6f81a5148f209014634ebee3b69a1073152406f67f467dcdb27ede009"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_105.webp",
+          "size_bytes": 33548,
+          "sha256": "9ea570f9fe8dcbd88cfefd37d023dfdd8308246dd9a358769eb29d4298da70bb"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_106.webp",
+          "size_bytes": 33408,
+          "sha256": "3a3dbc8cee0f82177f6183d8cd04435149ab20e2e27f377bf1aca488caea65f6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_107.webp",
+          "size_bytes": 33198,
+          "sha256": "6f1bf735fff5017ff60f897fae6bb4776482888ccfd4d40f4ca2cdc196ec6203"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_108.webp",
+          "size_bytes": 33220,
+          "sha256": "b66f262303288edeb232815fc07b2d13f1df0acfad2c6fddcb40b3ed2ca78e26"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_109.webp",
+          "size_bytes": 33102,
+          "sha256": "2d558735a64f68b4b4880544f3524cd10f49375b5dbde543ad126dd8861e6722"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_11.webp",
+          "size_bytes": 37378,
+          "sha256": "18566d054d7c56fc71078e430b86a3d0d1767eec13e7e8b0e398f0e6944d2cb9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_110.webp",
+          "size_bytes": 33176,
+          "sha256": "1d109c92bc64413f2885fcbd5dd7449883b71551148c91c64f659bc07c0ca721"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_111.webp",
+          "size_bytes": 33432,
+          "sha256": "c66b10eb537356a605695195094095e601d4cbfcef009fe37364df0daf17e9ad"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_112.webp",
+          "size_bytes": 33250,
+          "sha256": "eb75ec6f61fe0542b03bef39f5ffe48617bef355adeb5b448b38af7582eafd97"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_113.webp",
+          "size_bytes": 33524,
+          "sha256": "a0a7451d535c862bd61aee8d1e5765dd46a2b018f5a47291e46ccddcd156b2c5"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_114.webp",
+          "size_bytes": 33488,
+          "sha256": "565985753743ca4d306adfbc1108289889310e22b5ce2a46fb079cb65fc2a9fd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_115.webp",
+          "size_bytes": 33628,
+          "sha256": "f0c7c9fcd9c18678a8e062524b653adc5a1be928dd73e4e9b8d20a4fecc4a2f4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_116.webp",
+          "size_bytes": 34044,
+          "sha256": "18a24d58cc98f29fa9bffec8e457d8fdc71d89c4a8126a172cc19c78ad703199"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_117.webp",
+          "size_bytes": 34322,
+          "sha256": "8e3e7ae62ee0ff5fff03e5a66ae591ea48680326611308a472e18f810209ed61"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_118.webp",
+          "size_bytes": 34470,
+          "sha256": "e7452cd72fb5d864f7bddb4a5a325c421d722e0ab492fb0b344af5e0a04ab063"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_119.webp",
+          "size_bytes": 34880,
+          "sha256": "1cd12ff3d1a6d831cbf5fed1c3cfc6e18be5cd54e560e64c08e182042bd0cc53"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_12.webp",
+          "size_bytes": 37288,
+          "sha256": "00feb1855c42dc45f59749bd26de374b29de201968cc59b176d8bd9d632ef655"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_120.webp",
+          "size_bytes": 35388,
+          "sha256": "e88cc76528033e69d21cef93f568617b8cfcabbeb8dda1ce78b361db7ff93c77"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_121.webp",
+          "size_bytes": 36054,
+          "sha256": "55d5cecb80cae2e73b4ef2d026d42d41cc74387e32ada086937160ed45474113"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_122.webp",
+          "size_bytes": 36294,
+          "sha256": "9f48c64f4935301bcfb18cc673cab85a3931fa5d7d619ab24267c327123a26be"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_123.webp",
+          "size_bytes": 36728,
+          "sha256": "3006d342263c062bb3f195dd0c01e26ef3b610d02cf88f72ff590d12c3aa7072"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_124.webp",
+          "size_bytes": 37248,
+          "sha256": "d34fbbe87c3ff2efe3561089c2b64a7d60f024f1b7dbf776a46a023bb075abe2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_125.webp",
+          "size_bytes": 38114,
+          "sha256": "d0b2006f7a6884db3532ffc7c0c7f4f243ab46dea38352bf9ea69de71ce67b86"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_126.webp",
+          "size_bytes": 38944,
+          "sha256": "420dee5023972a0414bfadc949aa14f686425c330cc9705776920c658926ff9e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_127.webp",
+          "size_bytes": 39332,
+          "sha256": "c82800ecba32243003c0076c141afb4315db620f3f28d12f1e0d7378ec7918de"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_128.webp",
+          "size_bytes": 39910,
+          "sha256": "caace2ab7e7bdb0f7108a8cb6feb7d5cf5f6e27bace6e5bce790ce4d204d56db"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_129.webp",
+          "size_bytes": 41028,
+          "sha256": "9c40514cd49af8e35e4566ab0a8950d874044f73177395765a33632a377d3714"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_13.webp",
+          "size_bytes": 37226,
+          "sha256": "5ff23329c22d3e68eb26fafc264d7287a5ccfa9898b57b58d13252a48bcd13eb"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_130.webp",
+          "size_bytes": 42026,
+          "sha256": "fdfa16d777f806ebfd3bb1ad79776a0991cfb8c657af6efa9d52b24355248073"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_131.webp",
+          "size_bytes": 42292,
+          "sha256": "bf7a82682f6c633fe1e1b650808ba20129e5baab280d177970ce2fb42146c5a4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_132.webp",
+          "size_bytes": 44038,
+          "sha256": "1f976534f356deab2032a9592db619df2b087ba6285be05aa89ec7142990f760"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_133.webp",
+          "size_bytes": 42144,
+          "sha256": "1ffd1dc5dd1ccf8130b5f7ed8a784786a3d8ff2381f3279c3aaf306c5b4097b8"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_134.webp",
+          "size_bytes": 40948,
+          "sha256": "4009eb411fbbcf5590351dae9fe462d773d2ac224f0b435750fb5be64754adc3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_135.webp",
+          "size_bytes": 39774,
+          "sha256": "17d0fdec23da09a6c1e5273b2f0c2005a65751d6a7ea1b7635577ebd3e1e3d6d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_136.webp",
+          "size_bytes": 39372,
+          "sha256": "19e422f6a28ff7f67aaf4f14970e6809667cd0fe448898e3b9ddc4b6a5b4d26c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_137.webp",
+          "size_bytes": 38546,
+          "sha256": "67d0396603c998f240d3b3c0559537d7fc9e1136ecec8298f92f5a5a0a78daf2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_138.webp",
+          "size_bytes": 37916,
+          "sha256": "bad31e582f35c667b431d3521ea34f7dd2e3a29dbf288647cce9d142771d4607"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_139.webp",
+          "size_bytes": 37584,
+          "sha256": "e0d7b431853eff692f51dcde8a52d91dc0e31e00a326a68eba7e65bf06d26bbf"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_14.webp",
+          "size_bytes": 37144,
+          "sha256": "48ead3175a6071fc01480f24d04c9bf9e37882d30f144b4fbbf010b191e38f3a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_140.webp",
+          "size_bytes": 37190,
+          "sha256": "5a3eacd44f106580ad18e9871e77a6889563f57314c47c4a7878bbaa9e403d1d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_141.webp",
+          "size_bytes": 37330,
+          "sha256": "2b87678d4e30047edccf306e4aa7cc967a81e59ac5ccf0e641fecadee94877b4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_142.webp",
+          "size_bytes": 37944,
+          "sha256": "2e85b29ea6538ee401f93732ca5f2ddf130e3d8e010c6ddb51ee915745a7ab2b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_143.webp",
+          "size_bytes": 37132,
+          "sha256": "208e32c549e399d96625e5c355406569496da687ce631708409808265d52f4da"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_144.webp",
+          "size_bytes": 36888,
+          "sha256": "d171a8b8dab9d058208bb955817ea58a9cfaad3350e5d63c573720e03869e1a1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_145.webp",
+          "size_bytes": 37062,
+          "sha256": "0803feefd7e40972ee79f606c10693b3d4c35aa349b627af6e7ea2b70fd1bbd6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_146.webp",
+          "size_bytes": 37144,
+          "sha256": "48ead3175a6071fc01480f24d04c9bf9e37882d30f144b4fbbf010b191e38f3a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_147.webp",
+          "size_bytes": 37226,
+          "sha256": "5ff23329c22d3e68eb26fafc264d7287a5ccfa9898b57b58d13252a48bcd13eb"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_148.webp",
+          "size_bytes": 37288,
+          "sha256": "00feb1855c42dc45f59749bd26de374b29de201968cc59b176d8bd9d632ef655"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_149.webp",
+          "size_bytes": 37378,
+          "sha256": "18566d054d7c56fc71078e430b86a3d0d1767eec13e7e8b0e398f0e6944d2cb9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_15.webp",
+          "size_bytes": 37062,
+          "sha256": "0803feefd7e40972ee79f606c10693b3d4c35aa349b627af6e7ea2b70fd1bbd6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_150.webp",
+          "size_bytes": 37630,
+          "sha256": "ea860796d38e3157ab2d24ce27b34ef8da530b0e0c1f7f17e113c505a595a495"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_151.webp",
+          "size_bytes": 37486,
+          "sha256": "9dae39eb03a3832add948650ac163618abe390193a6ba404aaf60b2b59951be1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_152.webp",
+          "size_bytes": 37628,
+          "sha256": "c55484efd9b189b0725e312b8455c087fabfa20f0d1e7bd68e4e22ca347909ae"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_153.webp",
+          "size_bytes": 37986,
+          "sha256": "33af43268df28dbe700683a72b70780267788bc304c6c623611b358d3b426a3b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_154.webp",
+          "size_bytes": 38036,
+          "sha256": "de994f595cc955498837383e41d09af1437708a14a69d1b9bb6e6fa74fd9ef31"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_155.webp",
+          "size_bytes": 38254,
+          "sha256": "c6eb54517d70a800b915e2f129803beaa0a6fa578d42de71dad3f2df70ebd532"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_156.webp",
+          "size_bytes": 38374,
+          "sha256": "66f977fa694ca7ceb4440d1861d9b890594c130e3a5871778ebd837db42375b0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_157.webp",
+          "size_bytes": 38468,
+          "sha256": "784ae19596df50ad01a4624185a6a8834eb6e3b1775db720253354b657e1ec62"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_158.webp",
+          "size_bytes": 38950,
+          "sha256": "3186485f0f2062184a906f5fff7af71735dba54296b95e5535d5c4b2e76093c9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_159.webp",
+          "size_bytes": 39284,
+          "sha256": "994a13d67fc58db25ab12b67c52cdeec13911896e0282534fd5676fd625d950b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_16.webp",
+          "size_bytes": 36888,
+          "sha256": "d171a8b8dab9d058208bb955817ea58a9cfaad3350e5d63c573720e03869e1a1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_17.webp",
+          "size_bytes": 37132,
+          "sha256": "208e32c549e399d96625e5c355406569496da687ce631708409808265d52f4da"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_18.webp",
+          "size_bytes": 37944,
+          "sha256": "2e85b29ea6538ee401f93732ca5f2ddf130e3d8e010c6ddb51ee915745a7ab2b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_19.webp",
+          "size_bytes": 37330,
+          "sha256": "2b87678d4e30047edccf306e4aa7cc967a81e59ac5ccf0e641fecadee94877b4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_20.webp",
+          "size_bytes": 37190,
+          "sha256": "5a3eacd44f106580ad18e9871e77a6889563f57314c47c4a7878bbaa9e403d1d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_21.webp",
+          "size_bytes": 37584,
+          "sha256": "e0d7b431853eff692f51dcde8a52d91dc0e31e00a326a68eba7e65bf06d26bbf"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_22.webp",
+          "size_bytes": 37916,
+          "sha256": "bad31e582f35c667b431d3521ea34f7dd2e3a29dbf288647cce9d142771d4607"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_23.webp",
+          "size_bytes": 38546,
+          "sha256": "67d0396603c998f240d3b3c0559537d7fc9e1136ecec8298f92f5a5a0a78daf2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_24.webp",
+          "size_bytes": 39372,
+          "sha256": "19e422f6a28ff7f67aaf4f14970e6809667cd0fe448898e3b9ddc4b6a5b4d26c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_25.webp",
+          "size_bytes": 39774,
+          "sha256": "17d0fdec23da09a6c1e5273b2f0c2005a65751d6a7ea1b7635577ebd3e1e3d6d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_26.webp",
+          "size_bytes": 40948,
+          "sha256": "4009eb411fbbcf5590351dae9fe462d773d2ac224f0b435750fb5be64754adc3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_27.webp",
+          "size_bytes": 42144,
+          "sha256": "1ffd1dc5dd1ccf8130b5f7ed8a784786a3d8ff2381f3279c3aaf306c5b4097b8"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_28.webp",
+          "size_bytes": 44038,
+          "sha256": "1f976534f356deab2032a9592db619df2b087ba6285be05aa89ec7142990f760"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_29.webp",
+          "size_bytes": 42292,
+          "sha256": "bf7a82682f6c633fe1e1b650808ba20129e5baab280d177970ce2fb42146c5a4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_30.webp",
+          "size_bytes": 42026,
+          "sha256": "fdfa16d777f806ebfd3bb1ad79776a0991cfb8c657af6efa9d52b24355248073"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_31.webp",
+          "size_bytes": 41028,
+          "sha256": "9c40514cd49af8e35e4566ab0a8950d874044f73177395765a33632a377d3714"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_32.webp",
+          "size_bytes": 39910,
+          "sha256": "caace2ab7e7bdb0f7108a8cb6feb7d5cf5f6e27bace6e5bce790ce4d204d56db"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_33.webp",
+          "size_bytes": 39332,
+          "sha256": "c82800ecba32243003c0076c141afb4315db620f3f28d12f1e0d7378ec7918de"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_34.webp",
+          "size_bytes": 38944,
+          "sha256": "420dee5023972a0414bfadc949aa14f686425c330cc9705776920c658926ff9e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_35.webp",
+          "size_bytes": 38114,
+          "sha256": "d0b2006f7a6884db3532ffc7c0c7f4f243ab46dea38352bf9ea69de71ce67b86"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_36.webp",
+          "size_bytes": 37248,
+          "sha256": "d34fbbe87c3ff2efe3561089c2b64a7d60f024f1b7dbf776a46a023bb075abe2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_37.webp",
+          "size_bytes": 36728,
+          "sha256": "3006d342263c062bb3f195dd0c01e26ef3b610d02cf88f72ff590d12c3aa7072"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_38.webp",
+          "size_bytes": 36294,
+          "sha256": "9f48c64f4935301bcfb18cc673cab85a3931fa5d7d619ab24267c327123a26be"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_39.webp",
+          "size_bytes": 36054,
+          "sha256": "55d5cecb80cae2e73b4ef2d026d42d41cc74387e32ada086937160ed45474113"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_40.webp",
+          "size_bytes": 35388,
+          "sha256": "e88cc76528033e69d21cef93f568617b8cfcabbeb8dda1ce78b361db7ff93c77"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_41.webp",
+          "size_bytes": 34880,
+          "sha256": "1cd12ff3d1a6d831cbf5fed1c3cfc6e18be5cd54e560e64c08e182042bd0cc53"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_42.webp",
+          "size_bytes": 34470,
+          "sha256": "e7452cd72fb5d864f7bddb4a5a325c421d722e0ab492fb0b344af5e0a04ab063"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_43.webp",
+          "size_bytes": 34322,
+          "sha256": "8e3e7ae62ee0ff5fff03e5a66ae591ea48680326611308a472e18f810209ed61"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_44.webp",
+          "size_bytes": 34044,
+          "sha256": "18a24d58cc98f29fa9bffec8e457d8fdc71d89c4a8126a172cc19c78ad703199"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_45.webp",
+          "size_bytes": 33628,
+          "sha256": "f0c7c9fcd9c18678a8e062524b653adc5a1be928dd73e4e9b8d20a4fecc4a2f4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_46.webp",
+          "size_bytes": 33488,
+          "sha256": "565985753743ca4d306adfbc1108289889310e22b5ce2a46fb079cb65fc2a9fd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_47.webp",
+          "size_bytes": 33524,
+          "sha256": "a0a7451d535c862bd61aee8d1e5765dd46a2b018f5a47291e46ccddcd156b2c5"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_48.webp",
+          "size_bytes": 33250,
+          "sha256": "eb75ec6f61fe0542b03bef39f5ffe48617bef355adeb5b448b38af7582eafd97"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_49.webp",
+          "size_bytes": 33432,
+          "sha256": "c66b10eb537356a605695195094095e601d4cbfcef009fe37364df0daf17e9ad"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_50.webp",
+          "size_bytes": 33176,
+          "sha256": "1d109c92bc64413f2885fcbd5dd7449883b71551148c91c64f659bc07c0ca721"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_51.webp",
+          "size_bytes": 33102,
+          "sha256": "2d558735a64f68b4b4880544f3524cd10f49375b5dbde543ad126dd8861e6722"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_52.webp",
+          "size_bytes": 33220,
+          "sha256": "b66f262303288edeb232815fc07b2d13f1df0acfad2c6fddcb40b3ed2ca78e26"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_53.webp",
+          "size_bytes": 33198,
+          "sha256": "6f1bf735fff5017ff60f897fae6bb4776482888ccfd4d40f4ca2cdc196ec6203"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_54.webp",
+          "size_bytes": 33408,
+          "sha256": "3a3dbc8cee0f82177f6183d8cd04435149ab20e2e27f377bf1aca488caea65f6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_55.webp",
+          "size_bytes": 33548,
+          "sha256": "9ea570f9fe8dcbd88cfefd37d023dfdd8308246dd9a358769eb29d4298da70bb"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_56.webp",
+          "size_bytes": 33774,
+          "sha256": "0dde16b6f81a5148f209014634ebee3b69a1073152406f67f467dcdb27ede009"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_57.webp",
+          "size_bytes": 33840,
+          "sha256": "978637069b841567390012d9c8f63b6baad9f6c262a39bda0413f33057307cc6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_58.webp",
+          "size_bytes": 34144,
+          "sha256": "36de74698b895637bdffe960c8f7babfa697e3bfd850c37d08a907aa94326404"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_59.webp",
+          "size_bytes": 34172,
+          "sha256": "0f06f5231e567646cd79864accee785193ba208fe033018262d166876fa7745a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_60.webp",
+          "size_bytes": 34266,
+          "sha256": "34b0956db213e907c673220b6ee8cb26d4db7363f28823fd360f9764b151628c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_61.webp",
+          "size_bytes": 34546,
+          "sha256": "bceb067b679d1449879e63ecc76a2fd31448f02b94952993bb0c12b2b6121019"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_62.webp",
+          "size_bytes": 34856,
+          "sha256": "f543df604a625c40beccc6b737f9c5b1e39e78742ddec1e30337f1d74678d644"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_63.webp",
+          "size_bytes": 35204,
+          "sha256": "10199160033b2cd30f3a570419a40f1ae4b608a92ecd687edbaf502e955bb463"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_64.webp",
+          "size_bytes": 35164,
+          "sha256": "aaa4dd9d146110b4601d7804a36d02901d785243e46a8a6a8954e510b7235ea4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_65.webp",
+          "size_bytes": 35472,
+          "sha256": "f59e226e2b68a07faa12ad7ce7980be5e7630486a0a322ec94b156d510dcd84d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_66.webp",
+          "size_bytes": 35792,
+          "sha256": "a632c6ca17ece4cf9532457616378a59591b7474bfdb7ef1c8690ff6fd54973a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_67.webp",
+          "size_bytes": 35956,
+          "sha256": "015a69de3a9b388564e3cfc365206a1e0461beb2c2ac83d3b9a63f1a0eee6094"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_68.webp",
+          "size_bytes": 36246,
+          "sha256": "e315bcde14ae2b1fae0fbcb3b9fdf40e544c2292dfcc3087d1cd02700c7f8fab"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_69.webp",
+          "size_bytes": 36276,
+          "sha256": "cad2c6685fcad830fdf8b3885cc27606dd77acc20e87a811ade391cb28497433"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_70.webp",
+          "size_bytes": 36398,
+          "sha256": "c9f9dc6c23079ab82c5ca8ffac3f30f42f051c23b94246a27bbc31deb71ef546"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_71.webp",
+          "size_bytes": 36618,
+          "sha256": "906b4dfaa347b8ce7546a40232081c1b3afcfdd523c080f886d5089dc3911d9b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_72.webp",
+          "size_bytes": 36926,
+          "sha256": "205236b5d6e07475fbc31c173893a1a74deedc7beef97e03ec5ffc1de06eab01"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_73.webp",
+          "size_bytes": 37408,
+          "sha256": "fd8b7a03bf28f3bbdfcfa0a8616be6cc0627e1fa498b90c3d1ef5271a5f5c52c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_74.webp",
+          "size_bytes": 37394,
+          "sha256": "a24794df1d7c78833e33ef2777a1772739c1b7fe58e51cf167230478ddd68c1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_75.webp",
+          "size_bytes": 38034,
+          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_76.webp",
+          "size_bytes": 38034,
+          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_77.webp",
+          "size_bytes": 38046,
+          "sha256": "256c04fd87d26f7233504cbd1c5e3552fc1c649887893426b529f7729d580528"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_78.webp",
+          "size_bytes": 38294,
+          "sha256": "7c245009e48e5d80f138a2afeebbe0c261c5fbd63cfc504fb8c8639746c6855a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_79.webp",
+          "size_bytes": 38730,
+          "sha256": "30d3b8a1b27725f50d6964674affc4c0fb3a62ef94d088aefd2b3e226bf8e68b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_80.webp",
+          "size_bytes": 39060,
+          "sha256": "a6646dffaf0776254654934e1b485ea3c28457df3097bc9aa2c76ddcf9dc2dcf"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_81.webp",
+          "size_bytes": 38730,
+          "sha256": "30d3b8a1b27725f50d6964674affc4c0fb3a62ef94d088aefd2b3e226bf8e68b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_82.webp",
+          "size_bytes": 38294,
+          "sha256": "7c245009e48e5d80f138a2afeebbe0c261c5fbd63cfc504fb8c8639746c6855a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_83.webp",
+          "size_bytes": 38046,
+          "sha256": "256c04fd87d26f7233504cbd1c5e3552fc1c649887893426b529f7729d580528"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_84.webp",
+          "size_bytes": 38034,
+          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_85.webp",
+          "size_bytes": 38034,
+          "sha256": "94be0bb9ba66cb476383e923211aec05a0d092fac46c84d67c46e096957b8f1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_86.webp",
+          "size_bytes": 37394,
+          "sha256": "a24794df1d7c78833e33ef2777a1772739c1b7fe58e51cf167230478ddd68c1f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_87.webp",
+          "size_bytes": 37408,
+          "sha256": "fd8b7a03bf28f3bbdfcfa0a8616be6cc0627e1fa498b90c3d1ef5271a5f5c52c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_88.webp",
+          "size_bytes": 36926,
+          "sha256": "205236b5d6e07475fbc31c173893a1a74deedc7beef97e03ec5ffc1de06eab01"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_89.webp",
+          "size_bytes": 36618,
+          "sha256": "906b4dfaa347b8ce7546a40232081c1b3afcfdd523c080f886d5089dc3911d9b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_90.webp",
+          "size_bytes": 36398,
+          "sha256": "c9f9dc6c23079ab82c5ca8ffac3f30f42f051c23b94246a27bbc31deb71ef546"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_91.webp",
+          "size_bytes": 36276,
+          "sha256": "cad2c6685fcad830fdf8b3885cc27606dd77acc20e87a811ade391cb28497433"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_92.webp",
+          "size_bytes": 36246,
+          "sha256": "e315bcde14ae2b1fae0fbcb3b9fdf40e544c2292dfcc3087d1cd02700c7f8fab"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_93.webp",
+          "size_bytes": 35956,
+          "sha256": "015a69de3a9b388564e3cfc365206a1e0461beb2c2ac83d3b9a63f1a0eee6094"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_94.webp",
+          "size_bytes": 35792,
+          "sha256": "a632c6ca17ece4cf9532457616378a59591b7474bfdb7ef1c8690ff6fd54973a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_95.webp",
+          "size_bytes": 35472,
+          "sha256": "f59e226e2b68a07faa12ad7ce7980be5e7630486a0a322ec94b156d510dcd84d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_96.webp",
+          "size_bytes": 35164,
+          "sha256": "aaa4dd9d146110b4601d7804a36d02901d785243e46a8a6a8954e510b7235ea4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_97.webp",
+          "size_bytes": 35204,
+          "sha256": "10199160033b2cd30f3a570419a40f1ae4b608a92ecd687edbaf502e955bb463"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_98.webp",
+          "size_bytes": 34856,
+          "sha256": "f543df604a625c40beccc6b737f9c5b1e39e78742ddec1e30337f1d74678d644"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ba_trieu_nua_son/skin_ba_trieu_nua_son_99.webp",
+          "size_bytes": 34546,
+          "sha256": "bceb067b679d1449879e63ecc76a2fd31448f02b94952993bb0c12b2b6121019"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_00.webp",
+          "size_bytes": 139818,
+          "sha256": "7cbc3e79802b0f97ce4abc2217f5ce04c2f846bb6f7bce56048618b99532092e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_01.webp",
+          "size_bytes": 139758,
+          "sha256": "3f1dd839e05ff504eff6b6ef0ffe9aef1115b3ac777d1cf504115bd68756fd17"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_02.webp",
+          "size_bytes": 139940,
+          "sha256": "5452968a2a57d2ba09e00bd787fb12951e9ad8a2fb8b1eb6f1d586b2e6eeff3a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_03.webp",
+          "size_bytes": 138932,
+          "sha256": "370681879991084dfcc9b693a2838720a9105df125250647dbbf6715afc0a5f1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_04.webp",
+          "size_bytes": 139986,
+          "sha256": "513011cdd21a6b20d0efceafc998584f07df028c30ee283c231893e5c516d447"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_05.webp",
+          "size_bytes": 140472,
+          "sha256": "fb0d06f05807cc58ab4c4c4e03c291fa626a9ca486432c1345ac7b7fd2beb3b5"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_06.webp",
+          "size_bytes": 140292,
+          "sha256": "d1d4b1b61d815c5c63fe2aabcc471c794cb3d74b327c1983190d32d54ce6a48c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_07.webp",
+          "size_bytes": 140122,
+          "sha256": "c18fc561541c73291bba1479fcb9504e9eafac0fd4f5d3ad2de0cf6efdc739a8"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_08.webp",
+          "size_bytes": 139760,
+          "sha256": "ab8dc6f7fce0c9972ae356f7f396324d68b62f405bd6a199d534c412135d070a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_09.webp",
+          "size_bytes": 139178,
+          "sha256": "860eea58eda91afec5e4b987ea0ac4d3562bd70e5db2a997c2f1167b2978f9b0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_10.webp",
+          "size_bytes": 139268,
+          "sha256": "ab25faba868ed0f8afeea2a45c85fd5ebf326793e2d53456ed3bb3699ddde062"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_11.webp",
+          "size_bytes": 139444,
+          "sha256": "90f1e092024d0bbfb790cb28ccffa4f2a4693a33afaf2976ff2288b2a7a1022e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_12.webp",
+          "size_bytes": 139342,
+          "sha256": "a5c827a180f4166cffe21498709c2d264229275a03aa33f9bfd6b6a7ac957662"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_13.webp",
+          "size_bytes": 139916,
+          "sha256": "e73d78086b3a46ad9b58535f17e0c707a4f87f33d186f7366a43bef77c4334dd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_14.webp",
+          "size_bytes": 140156,
+          "sha256": "a233ec34d2122cd7770f952d930e350b7f78dddded90e6a266a1db017cb64fc9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_15.webp",
+          "size_bytes": 139736,
+          "sha256": "6717962ec20a63c1a90f931849a3029be29dcc3a87519dbea84423519e11a63b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_16.webp",
+          "size_bytes": 140804,
+          "sha256": "d047dfcd6ed65eea96f8fdde2a4de0ad027c1d674e8e5392f2608fca579952fb"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_17.webp",
+          "size_bytes": 141386,
+          "sha256": "3c684b38d3c3dccb788e01bee083c62df37751f69a4512b1fb9ead48a82c78c1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_18.webp",
+          "size_bytes": 141486,
+          "sha256": "76e79f109584e8448d728543242611bad1f58e87360f9c18743404c251cbdd80"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_19.webp",
+          "size_bytes": 140706,
+          "sha256": "0463dbdaa46730a991f691193ad608832093c119c06b8249a34197bb1f9219f6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_20.webp",
+          "size_bytes": 141086,
+          "sha256": "a80a1528f30671bfac785291f4b987918c23dd9201cba5b19f5e4325f809d9ec"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_21.webp",
+          "size_bytes": 139890,
+          "sha256": "5e772bebef24fc0ee1545996f77b39dd12188259b93010f63eaa2f8c625fc6da"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_22.webp",
+          "size_bytes": 140828,
+          "sha256": "75b238ea2b3fb104a72f2a72473884e749ab4a4acbf681c73149a6d82dd0e375"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_ltk_nhu_nguyet/skin_ltk_nhu_nguyet_23.webp",
+          "size_bytes": 139712,
+          "sha256": "eae9f2f7cd5ec324daed8e5ca004b35fd11913c2bc9ceceaa5fe41ec686cfee3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_00.webp",
+          "size_bytes": 28146,
+          "sha256": "edf05b0e7f01de6ad6f5792292d574b3bf23f2fb91a70129181447a1d9b6c503"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_01.webp",
+          "size_bytes": 27748,
+          "sha256": "bf0423cc41e514f694d908795e1652f4d64fa0ed3b1f5500b56d10987581ced9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_02.webp",
+          "size_bytes": 27308,
+          "sha256": "e776d3701b5fbe3f91adfc17e400fcdfde549f67accf3ee3dde2a68cfd964880"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_03.webp",
+          "size_bytes": 27072,
+          "sha256": "36e84813b300a347473190231479787583104173d13ca053809e43e53beca3b9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_04.webp",
+          "size_bytes": 26384,
+          "sha256": "97232cf695c25b906ce61ead8096098f936d12e4e50fd52e74990b385ee4dd85"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_05.webp",
+          "size_bytes": 26410,
+          "sha256": "69719fabf9ab9f415d8901a9ebbdbe047c6d4ecb551c5c3775daf8994bf785c6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_06.webp",
+          "size_bytes": 25832,
+          "sha256": "f878498a7121051db71d6084789a60e8d9ae65fb23ff25030b1550bf3745d9d1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_07.webp",
+          "size_bytes": 25706,
+          "sha256": "bab08a954050286a02947c103feb6e50d62fc9a56c3ff9a57acb2a383bcad640"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_08.webp",
+          "size_bytes": 25724,
+          "sha256": "146ae0be85977c15af47b76d05c14f7f4b8a7ac763cc74a7f81bb7612dad2068"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_09.webp",
+          "size_bytes": 25260,
+          "sha256": "a215adaf45ee59c412a9e07711a123abd695d157ce940d3a804086c8c239ee2d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_10.webp",
+          "size_bytes": 25062,
+          "sha256": "f451f0eca3319a42748affbe0c7ef069f4d0ee02f35186fce8ef820fea480941"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_100.webp",
+          "size_bytes": 30470,
+          "sha256": "04f3743d37e5ac83aed4a5acea461b254fa3c778ce7fd89736d4da9ed38c16f6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_101.webp",
+          "size_bytes": 30014,
+          "sha256": "b85188ec9f686a1ca85e2507d2fe04d314ef01134d49251881929f06b04aaea8"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_102.webp",
+          "size_bytes": 29444,
+          "sha256": "4dd408b03f8808c5cc5f7ee2622b8148e5f30122ca327573642d6b4b77bf8b1c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_103.webp",
+          "size_bytes": 28922,
+          "sha256": "4b01554ea2fde72018315949ea36b16123bb4f97da77d5f8d8805646efbdfa08"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_104.webp",
+          "size_bytes": 28768,
+          "sha256": "a8cbf9460b5f420d5a4c3bb25c899a96bb40fd9d3982f397d2400477c0c40e02"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_105.webp",
+          "size_bytes": 28416,
+          "sha256": "0c8af46849151d5d9705971fcc67dc59b4c9e8ded84c457e0b0424e8c921daed"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_106.webp",
+          "size_bytes": 28128,
+          "sha256": "6e2f0fdd2f700b2631bd1c28eaba0fa5e086c2ec66785f361fef7c3af7b48fa0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_107.webp",
+          "size_bytes": 27820,
+          "sha256": "452d5157c987bd832160a774025e66827cf06ca713e20239884670c2a3efd943"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_108.webp",
+          "size_bytes": 27572,
+          "sha256": "8059eb23d9a25143793e6b06fd20fc60699751d91186cec65b1031648f750c2f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_109.webp",
+          "size_bytes": 27464,
+          "sha256": "e07562a02cbd76baf5ddc56fd409a7fed42bc417feb87d7d0a3ea39b70ed5a4c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_11.webp",
+          "size_bytes": 25086,
+          "sha256": "8a8fbd52acc4860163e0742692d73f08ceb7cf09f7a968e7c5649041d16360d2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_110.webp",
+          "size_bytes": 27242,
+          "sha256": "8ea8d24c4c7e934dae7724621e4f1324dcdcb719acc607b53a68517615ef0b1d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_111.webp",
+          "size_bytes": 27056,
+          "sha256": "fcc82d5729c8a6cca8a5648d798f7afe749bb1df15ae1889f314c984435234dd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_112.webp",
+          "size_bytes": 27080,
+          "sha256": "3762fb8c13cc300bb0484f1b901a991f14c157f4f89c392a10f40ae0b6697e08"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_113.webp",
+          "size_bytes": 26808,
+          "sha256": "ba2ff8a6173359e17c08e5a213a55833b9a3644ee8b086c34825611d98449247"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_114.webp",
+          "size_bytes": 27080,
+          "sha256": "60cb769725292a0943d33ec9e8a50901e7a243fb3c8f7796458559e8be8df4ce"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_115.webp",
+          "size_bytes": 27366,
+          "sha256": "2106285d11e3d10e9a32488e53819de9b69af4a130cdeff91203fc58db7a058a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_116.webp",
+          "size_bytes": 27222,
+          "sha256": "ef421e7a087fb311b8b6bfa15d6d8a20da0960556bdea302a8109ab7cdfd0683"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_117.webp",
+          "size_bytes": 26858,
+          "sha256": "c23c40816e197a655fb3e48f963a9f8dbdefff0b21722ec8c328dbe868c1bf9b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_118.webp",
+          "size_bytes": 26610,
+          "sha256": "77c92c68d136b8bad8f635ef77e9f4f6197752b3347ffd7b2a1945b1c9fe288d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_119.webp",
+          "size_bytes": 27000,
+          "sha256": "7060fef62c9a30b914a7110e958cde9ca97f897e2922603608a115515a9f3699"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_12.webp",
+          "size_bytes": 25246,
+          "sha256": "fd1fdbfb27276fca2453d28e8428f50980d86f9b74aed43cd19d2f896cb33727"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_120.webp",
+          "size_bytes": 27402,
+          "sha256": "f6347b29cc91099912641b489623f0e913c5c9fe87045d3bc223f25f63804e33"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_121.webp",
+          "size_bytes": 27638,
+          "sha256": "8dc1de9e4e86ddb65e83ec593d0ff28bdc99ed5bd7e9c8457ff4b71c7da0caf4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_122.webp",
+          "size_bytes": 28514,
+          "sha256": "2d4ef1a93f5179a6ba10c8ac44d4e7cf051cd7dea481e3b6883b906e17cdea4f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_123.webp",
+          "size_bytes": 29336,
+          "sha256": "79a52a3e03a87c67c47ecb3be8e7bd9921c012dd440f86b8c10ac107139292f1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_124.webp",
+          "size_bytes": 28770,
+          "sha256": "4a94da773a9c2b1adf96580741277c0bfb3c353f3b261c99ee8341c4cfacc60f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_125.webp",
+          "size_bytes": 26162,
+          "sha256": "998beb0e6c07b5e10d341e203e18bf63a38398b65f5aef61a96e9ba734117a8e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_126.webp",
+          "size_bytes": 25394,
+          "sha256": "bef034ac248f41dc37faa8e9e0018a77c3b0878f10859a0e816ea95c7d307679"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_127.webp",
+          "size_bytes": 24618,
+          "sha256": "3c4f641033ae26157407cfd1f0373b1d20a92ad19dc241dea763706a0d392523"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_128.webp",
+          "size_bytes": 24420,
+          "sha256": "b007588ec7a4c0bbca485fa980558547f194ff1456249847384b590a1b779f64"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_129.webp",
+          "size_bytes": 24236,
+          "sha256": "f3491d156b33bfce2e965a95208693dbf6f5083186d1b033fd16f647bb1d4d28"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_13.webp",
+          "size_bytes": 25468,
+          "sha256": "c620c1edd29164e5afc8acb4b6c8d2c7f4094acbb3aa28f28ac7338ffb7b9bcd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_130.webp",
+          "size_bytes": 24210,
+          "sha256": "6dd498b8dba876ecca4064bff765865291262046bfdf7774aee55edbe9619491"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_131.webp",
+          "size_bytes": 24458,
+          "sha256": "6e3c5da6450db38b75f0c89118d11d0a452b7a1be3070b024dddb7812bc5a036"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_132.webp",
+          "size_bytes": 25960,
+          "sha256": "66deb9d2ad76006cf4371dac852d5d6f41889027b22111ecfc9d81fe6eaee31f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_133.webp",
+          "size_bytes": 26710,
+          "sha256": "03573df94f9866bd0d3c2659fd7724707e932d2b72cdbc788c3f06690e29fd57"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_134.webp",
+          "size_bytes": 26958,
+          "sha256": "629aea73783553a7e35ed45adb0305cc0c0feec98819467ac45b1f7261e1c468"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_135.webp",
+          "size_bytes": 26892,
+          "sha256": "eac0016aec4e8af9b5ad459767b4286eb0dc795ac63a7771e64e7e722a8cfede"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_136.webp",
+          "size_bytes": 26882,
+          "sha256": "b65b2a76bd15472d34836364311df8674069a06c47574a8ce760e493e112ac0f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_137.webp",
+          "size_bytes": 27298,
+          "sha256": "9e9773e797ac5d03c1bf153dae8d2b7021cbb1f15e388fc241a827defb76cfcc"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_138.webp",
+          "size_bytes": 27852,
+          "sha256": "5ec30d1503220f09b48b1c2ae416482afa2618f0aba9b53138152f3ff68db274"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_139.webp",
+          "size_bytes": 28376,
+          "sha256": "94e28bb287b11d515e4e0daad11cba3f4bb09dab743282bb11b5b6f3262bbba2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_14.webp",
+          "size_bytes": 25364,
+          "sha256": "d655120a56897e1c017264442b930f697feb46d50a1aff9c786922d0bb8b8e3b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_140.webp",
+          "size_bytes": 29408,
+          "sha256": "5dd3e14e0e3b86b42b4fd2e2b64424bd58fac1259ec4bb08ce35ddf91b47c5dd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_141.webp",
+          "size_bytes": 29230,
+          "sha256": "e399aab861d806b4ef8b97d8e3518915ddb5e28def66c5bd637c65a92b3ca236"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_142.webp",
+          "size_bytes": 26896,
+          "sha256": "0160ef9b8c4a075cf47569f63a5c28834b39c2eeb331ad03513d7da92f967706"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_143.webp",
+          "size_bytes": 26106,
+          "sha256": "af32a3dd2e67d1da3475c0453b9a970372dfd0d0349ce7f5a9f4771656b4bd12"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_144.webp",
+          "size_bytes": 25698,
+          "sha256": "5bf02d03ff4feb0251d51b9179e0bf4e0156189bdb94a439fef3537f65f2eb09"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_145.webp",
+          "size_bytes": 25406,
+          "sha256": "6c534e586d2d8231d8255c81237872c885bd6208260985973170daadb2809c04"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_146.webp",
+          "size_bytes": 25364,
+          "sha256": "d655120a56897e1c017264442b930f697feb46d50a1aff9c786922d0bb8b8e3b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_147.webp",
+          "size_bytes": 25468,
+          "sha256": "c620c1edd29164e5afc8acb4b6c8d2c7f4094acbb3aa28f28ac7338ffb7b9bcd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_148.webp",
+          "size_bytes": 25246,
+          "sha256": "fd1fdbfb27276fca2453d28e8428f50980d86f9b74aed43cd19d2f896cb33727"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_149.webp",
+          "size_bytes": 25086,
+          "sha256": "8a8fbd52acc4860163e0742692d73f08ceb7cf09f7a968e7c5649041d16360d2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_15.webp",
+          "size_bytes": 25406,
+          "sha256": "6c534e586d2d8231d8255c81237872c885bd6208260985973170daadb2809c04"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_150.webp",
+          "size_bytes": 25062,
+          "sha256": "f451f0eca3319a42748affbe0c7ef069f4d0ee02f35186fce8ef820fea480941"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_151.webp",
+          "size_bytes": 25260,
+          "sha256": "a215adaf45ee59c412a9e07711a123abd695d157ce940d3a804086c8c239ee2d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_152.webp",
+          "size_bytes": 25724,
+          "sha256": "146ae0be85977c15af47b76d05c14f7f4b8a7ac763cc74a7f81bb7612dad2068"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_153.webp",
+          "size_bytes": 25706,
+          "sha256": "bab08a954050286a02947c103feb6e50d62fc9a56c3ff9a57acb2a383bcad640"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_154.webp",
+          "size_bytes": 25832,
+          "sha256": "f878498a7121051db71d6084789a60e8d9ae65fb23ff25030b1550bf3745d9d1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_155.webp",
+          "size_bytes": 26410,
+          "sha256": "69719fabf9ab9f415d8901a9ebbdbe047c6d4ecb551c5c3775daf8994bf785c6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_156.webp",
+          "size_bytes": 26384,
+          "sha256": "97232cf695c25b906ce61ead8096098f936d12e4e50fd52e74990b385ee4dd85"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_157.webp",
+          "size_bytes": 27072,
+          "sha256": "36e84813b300a347473190231479787583104173d13ca053809e43e53beca3b9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_158.webp",
+          "size_bytes": 27308,
+          "sha256": "e776d3701b5fbe3f91adfc17e400fcdfde549f67accf3ee3dde2a68cfd964880"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_159.webp",
+          "size_bytes": 27748,
+          "sha256": "bf0423cc41e514f694d908795e1652f4d64fa0ed3b1f5500b56d10987581ced9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_16.webp",
+          "size_bytes": 25698,
+          "sha256": "5bf02d03ff4feb0251d51b9179e0bf4e0156189bdb94a439fef3537f65f2eb09"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_17.webp",
+          "size_bytes": 26106,
+          "sha256": "af32a3dd2e67d1da3475c0453b9a970372dfd0d0349ce7f5a9f4771656b4bd12"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_18.webp",
+          "size_bytes": 26896,
+          "sha256": "0160ef9b8c4a075cf47569f63a5c28834b39c2eeb331ad03513d7da92f967706"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_19.webp",
+          "size_bytes": 29230,
+          "sha256": "e399aab861d806b4ef8b97d8e3518915ddb5e28def66c5bd637c65a92b3ca236"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_20.webp",
+          "size_bytes": 29408,
+          "sha256": "5dd3e14e0e3b86b42b4fd2e2b64424bd58fac1259ec4bb08ce35ddf91b47c5dd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_21.webp",
+          "size_bytes": 28376,
+          "sha256": "94e28bb287b11d515e4e0daad11cba3f4bb09dab743282bb11b5b6f3262bbba2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_22.webp",
+          "size_bytes": 27852,
+          "sha256": "5ec30d1503220f09b48b1c2ae416482afa2618f0aba9b53138152f3ff68db274"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_23.webp",
+          "size_bytes": 27298,
+          "sha256": "9e9773e797ac5d03c1bf153dae8d2b7021cbb1f15e388fc241a827defb76cfcc"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_24.webp",
+          "size_bytes": 26882,
+          "sha256": "b65b2a76bd15472d34836364311df8674069a06c47574a8ce760e493e112ac0f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_25.webp",
+          "size_bytes": 26892,
+          "sha256": "eac0016aec4e8af9b5ad459767b4286eb0dc795ac63a7771e64e7e722a8cfede"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_26.webp",
+          "size_bytes": 26958,
+          "sha256": "629aea73783553a7e35ed45adb0305cc0c0feec98819467ac45b1f7261e1c468"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_27.webp",
+          "size_bytes": 26710,
+          "sha256": "03573df94f9866bd0d3c2659fd7724707e932d2b72cdbc788c3f06690e29fd57"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_28.webp",
+          "size_bytes": 25960,
+          "sha256": "66deb9d2ad76006cf4371dac852d5d6f41889027b22111ecfc9d81fe6eaee31f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_29.webp",
+          "size_bytes": 24458,
+          "sha256": "6e3c5da6450db38b75f0c89118d11d0a452b7a1be3070b024dddb7812bc5a036"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_30.webp",
+          "size_bytes": 24210,
+          "sha256": "6dd498b8dba876ecca4064bff765865291262046bfdf7774aee55edbe9619491"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_31.webp",
+          "size_bytes": 24236,
+          "sha256": "f3491d156b33bfce2e965a95208693dbf6f5083186d1b033fd16f647bb1d4d28"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_32.webp",
+          "size_bytes": 24420,
+          "sha256": "b007588ec7a4c0bbca485fa980558547f194ff1456249847384b590a1b779f64"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_33.webp",
+          "size_bytes": 24618,
+          "sha256": "3c4f641033ae26157407cfd1f0373b1d20a92ad19dc241dea763706a0d392523"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_34.webp",
+          "size_bytes": 25394,
+          "sha256": "bef034ac248f41dc37faa8e9e0018a77c3b0878f10859a0e816ea95c7d307679"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_35.webp",
+          "size_bytes": 26162,
+          "sha256": "998beb0e6c07b5e10d341e203e18bf63a38398b65f5aef61a96e9ba734117a8e"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_36.webp",
+          "size_bytes": 28770,
+          "sha256": "4a94da773a9c2b1adf96580741277c0bfb3c353f3b261c99ee8341c4cfacc60f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_37.webp",
+          "size_bytes": 29336,
+          "sha256": "79a52a3e03a87c67c47ecb3be8e7bd9921c012dd440f86b8c10ac107139292f1"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_38.webp",
+          "size_bytes": 28514,
+          "sha256": "2d4ef1a93f5179a6ba10c8ac44d4e7cf051cd7dea481e3b6883b906e17cdea4f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_39.webp",
+          "size_bytes": 27638,
+          "sha256": "8dc1de9e4e86ddb65e83ec593d0ff28bdc99ed5bd7e9c8457ff4b71c7da0caf4"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_40.webp",
+          "size_bytes": 27402,
+          "sha256": "f6347b29cc91099912641b489623f0e913c5c9fe87045d3bc223f25f63804e33"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_41.webp",
+          "size_bytes": 27000,
+          "sha256": "7060fef62c9a30b914a7110e958cde9ca97f897e2922603608a115515a9f3699"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_42.webp",
+          "size_bytes": 26610,
+          "sha256": "77c92c68d136b8bad8f635ef77e9f4f6197752b3347ffd7b2a1945b1c9fe288d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_43.webp",
+          "size_bytes": 26858,
+          "sha256": "c23c40816e197a655fb3e48f963a9f8dbdefff0b21722ec8c328dbe868c1bf9b"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_44.webp",
+          "size_bytes": 27222,
+          "sha256": "ef421e7a087fb311b8b6bfa15d6d8a20da0960556bdea302a8109ab7cdfd0683"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_45.webp",
+          "size_bytes": 27366,
+          "sha256": "2106285d11e3d10e9a32488e53819de9b69af4a130cdeff91203fc58db7a058a"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_46.webp",
+          "size_bytes": 27080,
+          "sha256": "60cb769725292a0943d33ec9e8a50901e7a243fb3c8f7796458559e8be8df4ce"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_47.webp",
+          "size_bytes": 26808,
+          "sha256": "ba2ff8a6173359e17c08e5a213a55833b9a3644ee8b086c34825611d98449247"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_48.webp",
+          "size_bytes": 27080,
+          "sha256": "3762fb8c13cc300bb0484f1b901a991f14c157f4f89c392a10f40ae0b6697e08"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_49.webp",
+          "size_bytes": 27056,
+          "sha256": "fcc82d5729c8a6cca8a5648d798f7afe749bb1df15ae1889f314c984435234dd"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_50.webp",
+          "size_bytes": 27242,
+          "sha256": "8ea8d24c4c7e934dae7724621e4f1324dcdcb719acc607b53a68517615ef0b1d"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_51.webp",
+          "size_bytes": 27464,
+          "sha256": "e07562a02cbd76baf5ddc56fd409a7fed42bc417feb87d7d0a3ea39b70ed5a4c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_52.webp",
+          "size_bytes": 27572,
+          "sha256": "8059eb23d9a25143793e6b06fd20fc60699751d91186cec65b1031648f750c2f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_53.webp",
+          "size_bytes": 27820,
+          "sha256": "452d5157c987bd832160a774025e66827cf06ca713e20239884670c2a3efd943"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_54.webp",
+          "size_bytes": 28128,
+          "sha256": "6e2f0fdd2f700b2631bd1c28eaba0fa5e086c2ec66785f361fef7c3af7b48fa0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_55.webp",
+          "size_bytes": 28416,
+          "sha256": "0c8af46849151d5d9705971fcc67dc59b4c9e8ded84c457e0b0424e8c921daed"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_56.webp",
+          "size_bytes": 28768,
+          "sha256": "a8cbf9460b5f420d5a4c3bb25c899a96bb40fd9d3982f397d2400477c0c40e02"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_57.webp",
+          "size_bytes": 28922,
+          "sha256": "4b01554ea2fde72018315949ea36b16123bb4f97da77d5f8d8805646efbdfa08"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_58.webp",
+          "size_bytes": 29444,
+          "sha256": "4dd408b03f8808c5cc5f7ee2622b8148e5f30122ca327573642d6b4b77bf8b1c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_59.webp",
+          "size_bytes": 30014,
+          "sha256": "b85188ec9f686a1ca85e2507d2fe04d314ef01134d49251881929f06b04aaea8"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_60.webp",
+          "size_bytes": 30470,
+          "sha256": "04f3743d37e5ac83aed4a5acea461b254fa3c778ce7fd89736d4da9ed38c16f6"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_61.webp",
+          "size_bytes": 30950,
+          "sha256": "e2cf15684c01d4709425b32b76a531bb44561b8a4544900747fcbafc682d1419"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_62.webp",
+          "size_bytes": 31202,
+          "sha256": "81935ca1a566efd22b9880177dd59f1f72bb7e800322f0fd6a7f0e7525c7296f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_63.webp",
+          "size_bytes": 31560,
+          "sha256": "d3ec5146e465984df4df90ae0b06392ee82b1a42ebd306db221aa16fbb094901"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_64.webp",
+          "size_bytes": 31506,
+          "sha256": "e88b55adc54636ca542563cc5e2ec2ef18d27fac19a018a12a2630bdf109da53"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_65.webp",
+          "size_bytes": 30770,
+          "sha256": "6311587060427b96f4c6f61dae6022d08f06d2ff05bd09cd4e7f958d05d87f64"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_66.webp",
+          "size_bytes": 30376,
+          "sha256": "5193ea6376dc81ade600a8faa2c54ff74e0bc1805feaab780b282372039071fc"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_67.webp",
+          "size_bytes": 29946,
+          "sha256": "e761017440e22f942fcc6bd65d698b52a943f8c8c89cbad1a750546da6cbc6c0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_68.webp",
+          "size_bytes": 29952,
+          "sha256": "05d29186bc62239a31adf6e463f304966166402829540372a7537c906db60f9c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_69.webp",
+          "size_bytes": 29812,
+          "sha256": "837a0f5ad4fc9c013b643b637e02d8bd7134abcd6db103fbf8e5a8223bba6fa2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_70.webp",
+          "size_bytes": 29870,
+          "sha256": "db2e16a5d43f7ce6294f7f09be1d9279257fca957a87c148cbcc6160f96b2076"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_71.webp",
+          "size_bytes": 29708,
+          "sha256": "739b73ac9f05383431110cdce18e7399388f405a0088311e007a318e39df9415"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_72.webp",
+          "size_bytes": 29536,
+          "sha256": "b9bae905080fb504f504828e44266a10f6353ddd2d6cbe1be80f92ad5b378457"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_73.webp",
+          "size_bytes": 29488,
+          "sha256": "1264348aa8ad2e513537b52c04a085fc2a0c14b00b0dff767f230c96eb0f0826"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_74.webp",
+          "size_bytes": 29516,
+          "sha256": "0f77a7be5addfd5d581715fc93fdf683afaefcb86476fc74792e66d3ae7e3129"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_75.webp",
+          "size_bytes": 29668,
+          "sha256": "2a4afa66454c2a4d1c520afb77951517fdf6d23474eed9992f0d215595fa4885"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_76.webp",
+          "size_bytes": 29602,
+          "sha256": "1529db1259cd1fc143e6e7991a596a7ec0f3e490ddb07af79f92d683dace952f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_77.webp",
+          "size_bytes": 29598,
+          "sha256": "df0e360c541016cb744597bb227ac9597cbaaf6e68c63751f7a28b2992c25069"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_78.webp",
+          "size_bytes": 29742,
+          "sha256": "83de629c58c635d373234f1bfb83f7788c02c4b5d740047a9cfce9db5052a31c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_79.webp",
+          "size_bytes": 29930,
+          "sha256": "c50b354cef497c9f8821fbc28a817204be4fbe3e8d790ff1a73ecc936fba13b3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_80.webp",
+          "size_bytes": 29834,
+          "sha256": "a3edd38c5e54f849f880c89a0cd1ef0f77c0b9f771af8748470603126caed862"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_81.webp",
+          "size_bytes": 29930,
+          "sha256": "c50b354cef497c9f8821fbc28a817204be4fbe3e8d790ff1a73ecc936fba13b3"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_82.webp",
+          "size_bytes": 29742,
+          "sha256": "83de629c58c635d373234f1bfb83f7788c02c4b5d740047a9cfce9db5052a31c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_83.webp",
+          "size_bytes": 29598,
+          "sha256": "df0e360c541016cb744597bb227ac9597cbaaf6e68c63751f7a28b2992c25069"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_84.webp",
+          "size_bytes": 29602,
+          "sha256": "1529db1259cd1fc143e6e7991a596a7ec0f3e490ddb07af79f92d683dace952f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_85.webp",
+          "size_bytes": 29668,
+          "sha256": "2a4afa66454c2a4d1c520afb77951517fdf6d23474eed9992f0d215595fa4885"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_86.webp",
+          "size_bytes": 29516,
+          "sha256": "0f77a7be5addfd5d581715fc93fdf683afaefcb86476fc74792e66d3ae7e3129"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_87.webp",
+          "size_bytes": 29488,
+          "sha256": "1264348aa8ad2e513537b52c04a085fc2a0c14b00b0dff767f230c96eb0f0826"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_88.webp",
+          "size_bytes": 29536,
+          "sha256": "b9bae905080fb504f504828e44266a10f6353ddd2d6cbe1be80f92ad5b378457"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_89.webp",
+          "size_bytes": 29708,
+          "sha256": "739b73ac9f05383431110cdce18e7399388f405a0088311e007a318e39df9415"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_90.webp",
+          "size_bytes": 29870,
+          "sha256": "db2e16a5d43f7ce6294f7f09be1d9279257fca957a87c148cbcc6160f96b2076"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_91.webp",
+          "size_bytes": 29812,
+          "sha256": "837a0f5ad4fc9c013b643b637e02d8bd7134abcd6db103fbf8e5a8223bba6fa2"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_92.webp",
+          "size_bytes": 29952,
+          "sha256": "05d29186bc62239a31adf6e463f304966166402829540372a7537c906db60f9c"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_93.webp",
+          "size_bytes": 29946,
+          "sha256": "e761017440e22f942fcc6bd65d698b52a943f8c8c89cbad1a750546da6cbc6c0"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_94.webp",
+          "size_bytes": 30376,
+          "sha256": "5193ea6376dc81ade600a8faa2c54ff74e0bc1805feaab780b282372039071fc"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_95.webp",
+          "size_bytes": 30770,
+          "sha256": "6311587060427b96f4c6f61dae6022d08f06d2ff05bd09cd4e7f958d05d87f64"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_96.webp",
+          "size_bytes": 31506,
+          "sha256": "e88b55adc54636ca542563cc5e2ec2ef18d27fac19a018a12a2630bdf109da53"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_97.webp",
+          "size_bytes": 31560,
+          "sha256": "d3ec5146e465984df4df90ae0b06392ee82b1a42ebd306db221aa16fbb094901"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_98.webp",
+          "size_bytes": 31202,
+          "sha256": "81935ca1a566efd22b9880177dd59f1f72bb7e800322f0fd6a7f0e7525c7296f"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/anim_thi_sach_me_linh/skin_thi_sach_me_linh_99.webp",
+          "size_bytes": 30950,
+          "sha256": "e2cf15684c01d4709425b32b76a531bb44561b8a4544900747fcbafc682d1419"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ba_trieu_nua_son.jpg",
+          "size_bytes": 185578,
+          "sha256": "4864c5953eb3c93e9df697b9fa342856f985a9c124782c2f0e2d1abc370a9035"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_bach_tuong_than_khi.png",
+          "size_bytes": 187455,
+          "sha256": "4abe24155ce07b6e138663697147cd124eac7eaffa37f63bc8bf0372623b37c9"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_ltk_nhu_nguyet.jpg",
+          "size_bytes": 230653,
+          "sha256": "c2254b94a69c2f09360161053f12ce558771f52061efbb698371694b0ddb2dfa"
+        },
+        {
+          "path": "assets/heroes_skins_transparent/skin_thi_sach_me_linh.jpg",
+          "size_bytes": 177363,
+          "sha256": "b08bd57265a33b7d577cc8c962b279cb1c443ac3e83db9eaaca73b70729349a6"
+        }
+      ]
+    }
+  ]
+}
